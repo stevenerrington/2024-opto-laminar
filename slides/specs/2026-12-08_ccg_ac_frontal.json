@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-09",
+  "title": "No directed AC → frontal spike coupling beyond stimulus locking",
+  "figure": "ccg_ac_frontal.png",
+  "figure_caption": "Shift-predictor-corrected cross-correlograms (lag = frontal − AC) between pooled responsive AC and frontal sites. A: during stimulation (50–1000 ms); B: between trains; C: each pair session; D: lag windows.",
+  "results": [
+    "Forward window (+20 to +120 ms): z +0.07 (p = 0.08), same as reverse (p = 0.57); nothing between trains",
+    "0/221 individual site pairs exceed z = 2 in either direction",
+    "Small zero-lag excess also present in non-pair blue sessions and between trains: shared state, not a pathway",
+    "Limited to strong, timing-precise coupling; a jittered 60 ms polysynaptic route would be hard to detect"
+  ],
+  "method": "CCG of MUA spike times (2 ms bins, ±200 ms); shift predictor = AC train i × frontal train i+k (k = 1–10); z = (raw − predictor mean) / predictor SD.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:25 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/ccg_ac_frontal.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events)"
+    ],
+    [
+      "Outputs",
+      "results/ccg_ac_frontal_sessions.csv · results/figures/ccg_ac_frontal.png"
+    ]
+  ]
+}

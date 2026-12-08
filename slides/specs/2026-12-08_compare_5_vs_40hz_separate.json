@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-14",
+  "title": "5 Hz and 40 Hz share the frontal onset response; what follows differs",
+  "figure": "compare_5_vs_40hz_separate.png",
+  "figure_caption": "Top: 5 Hz; bottom: 40 Hz (same 31 day × fibre pairs). Columns: AC MUA, frontal MUA, frontal evoked LFP (RMS z), frontal induced power (ERP removed).",
+  "results": [
+    "AC: large burst every 5 Hz on-period; at 40 Hz follows each pulse, adapting to z ≈ 7",
+    "Frontal MUA: identical onset peak (~70 ms, z ≈ 1.8); small later bursts at 5 Hz; offset response at 40 Hz",
+    "Frontal induced power: 5 Hz late θ–α increase (from ~500 ms); 40 Hz brief onset γ, then θ–α decrease (150–600 ms)",
+    "LFP channels: responsive-site derivations in pair sessions, all channels otherwise"
+  ],
+  "method": "Mean ± SEM over sessions; MUA z (5 ms bins); Morlet induced power, dB vs −500 to −100 ms.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:39 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/compare_5_vs_40hz.py · analysis/lfp_erp_osc_pairs.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (LFP + events)"
+    ],
+    [
+      "Outputs",
+      "results/figures/compare_5_vs_40hz_separate.png"
+    ]
+  ]
+}

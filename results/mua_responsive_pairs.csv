@@ -1,0 +1,87 @@
+session,condition,fibre,ac_area,fr_area,n_ac,n_fr,n_pairs,ac_sites,fr_sites
+troy-opto-2021-07-12a,blue 5 Hz,superficial,AC,premotor (PMv/F5),1,0,0,7,
+troy-opto-2021-07-12b,blue 40 Hz,superficial,AC,premotor (PMv/F5),1,0,0,7,
+troy-opto-2021-07-12c,red 40 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-07-12d,blue 40 Hz,deep,AC,premotor (PMv/F5),3,0,0,5 7 9,
+troy-opto-2021-07-12e,blue 40 Hz,deep,AC,premotor (PMv/F5),3,0,0,7 8 9,
+troy-opto-2021-07-12f,blue 40 Hz,deep,AC,premotor (PMv/F5),2,1,2,7 9,9
+troy-opto-2021-07-12g,blue 40 Hz,deep,AC,premotor (PMv/F5),2,0,0,8 9,
+troy-opto-2021-07-14a,blue 5 Hz,superficial,AC,44,6,3,18,4 7 8 9 10 11,6 8 16
+troy-opto-2021-07-14b,blue 40 Hz,superficial,AC,44,7,0,0,4 6 7 8 9 10 11,
+troy-opto-2021-07-14c,blue 40 Hz,deep,AC,44,9,7,63,6 7 8 9 10 11 12 13 14,6 8 10 13 14 15 16
+troy-opto-2021-07-14d,blue 5 Hz,deep,AC,44,7,0,0,7 8 9 10 11 12 13,
+troy-opto-2021-07-16a,blue 5 Hz,deep,AC,premotor (PMv/F5),7,1,7,9 10 11 12 13 14 15,8
+troy-opto-2021-07-19a,blue 40 Hz,deep,AC,44,11,2,22,5 6 7 8 9 10 11 12 13 14 15,9 14
+troy-opto-2021-07-19b,blue 5 Hz,deep,AC,44,12,0,0,5 6 7 8 9 10 11 12 13 14 15 16,
+troy-opto-2021-07-19c,blue 5 Hz,superficial,AC,44,8,0,0,4 5 6 7 8 9 10 11,
+troy-opto-2021-07-19d,blue 40 Hz,superficial,AC,44,8,0,0,4 5 6 7 8 9 10 11,
+troy-opto-2021-07-30a,blue 5 Hz,deep,AC,44,0,4,0,,3 4 5 6
+troy-opto-2021-07-30b,blue 5 Hz,deep,AC,44,0,4,0,,3 4 5 6
+troy-opto-2021-07-30c,blue 5 Hz,deep,AC,44,1,5,5,9,2 3 4 5 6
+troy-opto-2021-07-30d,blue 5 Hz,deep,AC,44,0,1,0,,3
+troy-opto-2021-08-04a,blue 5 Hz,deep,AC,premotor (PMv/F5),0,1,0,,6
+troy-opto-2021-08-04b,blue 40 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-08-04c,blue 40 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-08-04d,blue 5 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-08-06a,blue 5 Hz,deep,AC,44,0,1,0,,14
+troy-opto-2021-08-06b,blue 40 Hz,deep,AC,44,0,0,0,,
+troy-opto-2021-08-06c,blue 40 Hz,superficial,AC,44,3,0,0,2 3 6,
+troy-opto-2021-08-06d,blue 5 Hz,superficial,AC,44,2,0,0,2 3,
+troy-opto-2021-08-11a,blue 5 Hz,deep,AC,premotor (PMv/F5),7,0,0,7 8 9 10 11 12 13,
+troy-opto-2021-08-11b,blue 40 Hz,deep,AC,premotor (PMv/F5),7,0,0,7 8 9 10 11 12 13,
+troy-opto-2021-08-11c,blue 40 Hz,superficial,AC,premotor (PMv/F5),5,0,0,7 8 9 10 12,
+troy-opto-2021-08-11d,blue 5 Hz,superficial,AC,premotor (PMv/F5),6,0,0,7 8 9 10 12 13,
+troy-opto-2021-08-13a,blue 40 Hz,deep,AC,premotor (PMv/F5),1,1,1,4,2
+troy-opto-2021-08-13b,blue 40 Hz,superficial,AC,premotor (PMv/F5),1,3,3,4,2 4 10
+troy-opto-2021-08-13c,blue 5 Hz,superficial,AC,premotor (PMv/F5),1,0,0,4,
+troy-opto-2021-09-01a,blue 40 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-09-01b,blue 5 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-09-01c,blue 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-09-01d,blue 40 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-09-03a,blue 40 Hz,superficial,AC,44,5,2,10,5 6 7 8 9,6 9
+troy-opto-2021-09-03b,blue 5 Hz,superficial,AC,44,5,2,10,5 6 7 8 9,2 10
+troy-opto-2021-09-03c,blue 5 Hz,deep,AC,44,7,0,0,6 7 8 9 10 11 12,
+troy-opto-2021-09-03d,blue 40 Hz,deep,AC,44,9,0,0,1 5 6 7 8 9 10 11 12,
+troy-opto-2021-09-08a,blue 5 Hz,superficial,AC,44,0,0,0,,
+troy-opto-2021-09-08b,blue 40 Hz,superficial,AC,44,0,0,0,,
+troy-opto-2021-09-08c,blue 40 Hz,deep,AC,44,0,0,0,,
+troy-opto-2021-09-09a,blue 5 Hz,superficial,AC,44,5,2,10,4 5 6 10 12,10 13
+troy-opto-2021-09-09b,blue 40 Hz,superficial,AC,44,5,0,0,3 7 10 11 12,
+troy-opto-2021-09-09c,blue 40 Hz,deep,AC,44,10,0,0,4 5 7 9 10 11 12 13 14 16,
+troy-opto-2021-09-09d,blue 5 Hz,deep,AC,44,7,0,0,7 10 11 12 13 14 16,
+troy-opto-2021-09-09e,red 5 Hz,deep,AC,44,0,0,0,,
+troy-opto-2021-09-24a,blue 40 Hz,superficial,AC,44,1,2,2,5,2 14
+troy-opto-2021-09-24b,blue 5 Hz,superficial,AC,44,1,0,0,5,
+troy-opto-2021-09-24c,blue 5 Hz,deep,AC,44,5,1,5,5 8 9 10 11,14
+troy-opto-2021-09-24d,blue 40 Hz,deep,AC,44,3,1,3,5 8 9,14
+troy-opto-2021-09-29a,blue 5 Hz,superficial,AC,44,0,0,0,,
+troy-opto-2021-09-29b,blue 40 Hz,superficial,AC,44,15,0,0,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,
+troy-opto-2021-09-29c,red 40 Hz,deep,AC,44,0,0,0,,
+troy-opto-2021-10-18b,blue 40 Hz,superficial,AC,44,9,2,18,1 2 3 4 5 6 7 8 9,10 12
+troy-opto-2021-10-18c,blue 40 Hz,deep,AC,44,6,0,0,2 6 7 8 9 10,
+troy-opto-2021-10-18d,blue 5 Hz,deep,AC,44,7,5,35,2 3 6 7 8 9 10,8 9 10 11 12
+troy-opto-2021-10-22a,blue 5 Hz,superficial,AC,premotor (PMv/F5),0,1,0,,15
+troy-opto-2021-10-22b,blue 40 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-10-22c,blue 5 Hz,deep,AC,premotor (PMv/F5),0,1,0,,15
+troy-opto-2021-10-22d,blue 40 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-10-22e,red 5 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-10-22f,red 40 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-10-22g,blue 40 Hz,deep,AC,premotor (PMv/F5),0,1,0,,14
+troy-opto-2021-10-22h,blue 5 Hz,deep,AC,premotor (PMv/F5),0,2,0,,14 15
+troy-opto-2021-10-25a,blue 5 Hz,deep,AC,premotor (PMv/F5),1,3,3,13,11 12 13
+troy-opto-2021-10-25b,blue 40 Hz,deep,AC,premotor (PMv/F5),1,0,0,13,
+troy-opto-2021-10-25c,blue 40 Hz,superficial,AC,premotor (PMv/F5),1,3,3,13,11 12 13
+troy-opto-2021-10-25d,blue 5 Hz,superficial,AC,premotor (PMv/F5),1,1,1,13,12
+troy-opto-2021-10-25e,red 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-11-04f,red 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-11-05b,blue 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-11-05d,red 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-11-05f,blue 40 Hz,deep,AC,premotor (PMv/F5),0,2,0,,5 9
+troy-opto-2021-11-08b,blue 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2021-11-08d,red 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2022-02-04a,blue 5 Hz,deep,AC,premotor (PMv/F5),0,4,0,,3 5 6 7
+troy-opto-2022-02-04b,blue 40 Hz,deep,AC,premotor (PMv/F5),0,6,0,,2 3 4 5 6 7
+troy-opto-2022-02-09a,blue 5 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2022-02-09b,blue 40 Hz,deep,AC,premotor (PMv/F5),0,0,0,,
+troy-opto-2022-02-09c,blue 40 Hz,superficial,AC,premotor (PMv/F5),0,1,0,,6
+troy-opto-2022-02-09d,blue 5 Hz,superficial,AC,premotor (PMv/F5),0,0,0,,

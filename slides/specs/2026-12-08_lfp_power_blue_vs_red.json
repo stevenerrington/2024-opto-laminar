@@ -1,0 +1,41 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-02",
+  "title": "Blue (not red) light modulates AC LFP on most channels, not frontal",
+  "figure": "lfp_power_blue_vs_red.png",
+  "figure_caption": "Top: AC (stimulated probe); bottom: frontal (recorded probe). A–B, F–G: example day 2021-10-22 (blue vs red, same placement): mean LFP and time–frequency power. C, H: spectra over all penetrations. D, I: modulated channels per penetration. E: profile around the light site. J: frontal induced band power.",
+  "results": [
+    "AC stim-frequency power: blue +3.0 dB (5 Hz), +6.4 dB (40 Hz); red ≈ 0 dB",
+    "Modulated channels per AC penetration (median of 15): blue 11.5 (5 Hz), 14 (40 Hz); red 0 (p < .001, .009). Peak at the light site, halving within ~0.5 mm",
+    "AC induced θ at 40 Hz: blue −0.7 vs red +0.2 dB (p = .006)",
+    "Frontal: median 0 modulated channels for both colours; no blue–red difference in any band",
+    "Caveats: red n = 11 (7 at 5 Hz, 4 at 40 Hz); blue's light artefact is larger than red's"
+  ],
+  "method": "Bipolar LFP; multitaper power, stim 200–700 ms vs baseline −600 to −100 ms. Channels: Wilcoxon across trains, BH-FDR per penetration (q < .05). Blue vs red: Mann–Whitney on penetrations.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 08:31 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/lfp_bandpower_extract.py · analysis/lfp_power_blue_vs_red.py"
+    ],
+    [
+      "Data",
+      "Mnemosyne:/Data/2025_macaque_opto (.mat LFP + laser events) · results/opto_log_curated.csv"
+    ],
+    [
+      "Outputs",
+      "results/lfp_bluered_{channel_stats,penetration,tests}.csv · results/figures/lfp_power_blue_vs_red.png"
+    ]
+  ]
+}

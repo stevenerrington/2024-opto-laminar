@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-13",
+  "title": "5 vs 40 Hz: same frontal response; 40 Hz lowers frontal θ–α",
+  "figure": "compare_5_vs_40hz.png",
+  "figure_caption": "Paired within day and fibre (31 pairs, 19 days). A–D: AC drive, frontal MUA, latency and ERP. E: proportions. F–G: AC and frontal MUA time courses. H: frontal induced power, 40 − 5 Hz.",
+  "results": [
+    "AC drive slightly larger at 40 Hz (log2 1.54 vs 1.16, p = 0.03); AC driven in ~60% at both",
+    "Frontal MUA response, responder rate (42% vs 42%), latency and ERP: no difference (all p ≥ 0.5)",
+    "Frontal induced θ and α lower at 40 Hz than 5 Hz (≈ −0.4 dB, p < 0.001)",
+    "The 40 Hz θ–α decrease is the cleaner part; at 5 Hz, variable pulse-locked responses can leak into induced θ"
+  ],
+  "method": "Paired Wilcoxon on day × fibre means; exact McNemar for proportions. Induced power: bipolar, ERP removed, stim 200–700 vs −600 to −100 ms.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:39 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/compare_5_vs_40hz.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (LFP + events)"
+    ],
+    [
+      "Outputs",
+      "results/compare_5_vs_40hz_{pairs,tests}.csv · results/figures/compare_5_vs_40hz.png"
+    ]
+  ]
+}

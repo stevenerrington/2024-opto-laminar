@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-07-01",
+  "title": "Light drives AC spiking focally; frontal responses are weaker and patchy",
+  "figure": "mua_contacts_on_mri.png",
+  "figure_caption": "Every contact (150 µm bar) of every penetration on Troy's T1; opacity = light-evoked MUA z. Blue: laser (AC) probe, 0–1000 ms train. Red: recorded (frontal) probe, 50–200 ms.",
+  "results": [
+    "86 AC-stim sessions, 172 penetrations, 2,752 contacts placed on the MRI (rig x/y + drive depth)",
+    "AC (laser) probe: ≥1 driven contact in 58% of penetrations; strongest drive confined to 1–2 contacts (99th pct z = 12)",
+    "Frontal probe: ≥1 responsive contact in 37% of penetrations; effects ~6× smaller (99th pct z = 1.9), strongest in anterior penetrations on deeper contacts",
+    "Spatial patterns are descriptive only; contact positions carry ~1 mm uncertainty"
+  ],
+  "method": "MUA: 500–5000 Hz, probe-median reference, −4×MAD crossings from raw 32 kHz .dat. Per contact: PSTH z vs −500–0 ms baseline; Wilcoxon train vs baseline, BH-FDR per probe (q < 0.05).",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-07 15:54 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/mua_ac_stim.ipynb (MUA extraction) · analysis/mua_contact_effects.py · analysis/mua_contacts_on_mri.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events) · 2024-aglt-sequence/data/TROUK1_T1_chamberAligned.nii.gz"
+    ],
+    [
+      "Outputs",
+      "results/mua_contact_effects.csv · results/figures/mua_contacts_on_mri.png"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-03",
+  "title": "Blue − red spectra: big AC effect at stim frequency, none in frontal",
+  "figure": "lfp_psd_blue_minus_red.png",
+  "figure_caption": "Blue minus red LFP power (dB) in matched same-day pairs (same placement and fibre). A–D: spectra (thin lines = pairs; dashed = baseline-corrected). E–F: difference at the stimulation frequency. G–H: channels differing at the stimulation frequency per pair.",
+  "results": [
+    "9 matched pairs (6 at 5 Hz, 3 at 40 Hz); one red session per pair; fibre matched in 8/9",
+    "AC at the stim frequency: blue − red = +5.7 dB (pooled t(8) = 4.04, p = .004); 5 Hz +5.1 dB (p = .025), 40 Hz +6.8 dB (n = 3, p = .16)",
+    "AC channels with blue > red at the stim frequency: median 10 of 15 per pair; red > blue: 0",
+    "Frontal: +0.7 dB (t(8) = 1.28, p = .24); median 1 channel per pair. One day (2021-09-09) shows +5 dB at 5 Hz",
+    "No frequency bin survives FDR across 1–60 Hz (n ≤ 6 pairs)"
+  ],
+  "method": "Stim-window PSD (200–700 ms, multitaper) → dB → blue − red, median over channels; one-sample t-test across pairs. Channels: Welch t-test, blue vs red trains, BH-FDR.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 08:55 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/lfp_bandpower_extract.py · analysis/lfp_psd_blue_minus_red.py"
+    ],
+    [
+      "Data",
+      "Mnemosyne:/Data/2025_macaque_opto (.mat LFP + laser events) · results/opto_log_curated.csv"
+    ],
+    [
+      "Outputs",
+      "results/lfp_blue_minus_red_{pairs,tests}.csv · results/figures/lfp_psd_blue_minus_red.png"
+    ]
+  ]
+}

@@ -1,0 +1,198 @@
+session,i,j,k,master,area,hz
+troy-opto-2021-07-08b,112.0,96.0,15.551125541125522,auditory,Auditory core/belt,5
+troy-opto-2021-07-08d,112.0,96.0,14.360649350649329,auditory,Auditory core/belt,5
+troy-opto-2021-07-12a,105.0,100.0,33.17014430014429,frontal,Premotor (PMv/F5),5
+troy-opto-2021-07-12b,112.0,98.0,14.914372294372274,auditory,Auditory core/belt,40
+troy-opto-2021-07-12d,112.0,98.0,13.485800865800845,auditory,Auditory core/belt,40
+troy-opto-2021-07-14a,112.0,100.0,13.594188311688288,auditory,Auditory core/belt,5
+troy-opto-2021-07-14b,112.0,100.0,13.11799783549781,auditory,Auditory core/belt,40
+troy-opto-2021-07-14c,112.0,100.0,11.92752164502162,auditory,White matter,40
+troy-opto-2021-07-14d,112.0,100.0,11.689426406926383,auditory,White matter,5
+troy-opto-2021-07-14e,112.0,100.0,30.224574314574305,frontal,Premotor (PMv/F5),5
+troy-opto-2021-07-14f,112.0,100.0,31.26222943722943,frontal,Premotor (PMv/F5),5
+troy-opto-2021-07-14g,112.0,100.0,32.92844155844155,frontal,Premotor (PMv/F5),5
+troy-opto-2021-07-14h,112.0,100.0,34.433650793650784,frontal,White matter,5
+troy-opto-2021-07-14i,112.0,100.0,35.78194805194805,frontal,White matter,5
+troy-opto-2021-07-16a,110.0,100.0,14.126161616161593,auditory,Auditory core/belt,5
+troy-opto-2021-07-19a,110.0,101.0,13.327965367965348,auditory,Auditory core/belt,40
+troy-opto-2021-07-19b,110.0,101.0,13.089870129870109,auditory,Auditory core/belt,5
+troy-opto-2021-07-19c,110.0,101.0,14.280346320346297,auditory,Auditory core/belt,5
+troy-opto-2021-07-19d,110.0,101.0,14.280346320346297,auditory,Auditory core/belt,40
+troy-opto-2021-07-19e,110.0,101.0,31.58647907647907,frontal,Premotor (PMv/F5),5
+troy-opto-2021-07-19f,110.0,101.0,33.17287157287157,frontal,Premotor (PMv/F5),5
+troy-opto-2021-07-19g,110.0,101.0,34.75926406926406,frontal,White matter,5
+troy-opto-2021-07-19h,110.0,101.0,34.75926406926406,frontal,White matter,5
+troy-opto-2021-07-21a,108.0,101.0,33.64545454545454,frontal,White matter,5
+troy-opto-2021-07-21b,108.0,101.0,33.64545454545454,frontal,White matter,5
+troy-opto-2021-07-21c,108.0,101.0,33.64545454545454,frontal,White matter,5
+troy-opto-2021-07-21d,108.0,101.0,14.59874458874457,auditory,Auditory core/belt,5
+troy-opto-2021-07-21e,108.0,101.0,33.64545454545454,frontal,White matter,5
+troy-opto-2021-07-21f,108.0,101.0,33.64545454545454,frontal,White matter,40
+troy-opto-2021-07-28a,110.0,103.0,33.95927849927849,frontal,White matter,5
+troy-opto-2021-07-28b,110.0,103.0,18.723910533910516,auditory,SII / SI,5
+troy-opto-2021-07-28c,110.0,103.0,15.551125541125522,auditory,White matter,5
+troy-opto-2021-07-28d,110.0,103.0,15.551125541125522,auditory,White matter,5
+troy-opto-2021-07-30a,107.0,101.0,12.757041847041831,auditory,Auditory core/belt,5
+troy-opto-2021-07-30b,107.0,101.0,13.555238095238074,auditory,Auditory core/belt,5
+troy-opto-2021-07-30c,107.0,101.0,14.115339105339089,auditory,Auditory core/belt,5
+troy-opto-2021-07-30d,107.0,101.0,15.701731601731586,auditory,White matter,5
+troy-opto-2021-07-30e,107.0,101.0,17.28812409812409,auditory,White matter,5
+troy-opto-2021-07-30f,107.0,101.0,18.87451659451659,auditory,White matter,5
+troy-opto-2021-07-30g,107.0,101.0,20.699004329004325,auditory,White matter,5
+troy-opto-2021-07-30h,107.0,101.0,28.869062049062045,frontal,White matter,5
+troy-opto-2021-07-30i,107.0,101.0,27.916681096681096,frontal,White matter,40
+troy-opto-2021-08-02a,107.0,101.0,27.36610750360749,frontal,Frontal operculum,5
+troy-opto-2021-08-02b,107.0,101.0,27.128012265512254,frontal,Frontal operculum,40
+troy-opto-2021-08-02c,107.0,101.0,28.318488455988444,frontal,White matter,40
+troy-opto-2021-08-02d,107.0,101.0,28.318488455988444,frontal,White matter,5
+troy-opto-2021-08-02f,107.0,101.0,32.68673881673881,frontal,Premotor (PMv/F5),5
+troy-opto-2021-08-04a,107.0,105.0,13.317142857142837,auditory,Auditory core/belt,5
+troy-opto-2021-08-04b,107.0,105.0,13.555238095238074,auditory,Auditory core/belt,40
+troy-opto-2021-08-04e,107.0,105.0,24.431890331890322,frontal,Frontal operculum,5
+troy-opto-2021-08-04f,107.0,105.0,24.981991341991332,frontal,Frontal operculum,5
+troy-opto-2021-08-04g,107.0,105.0,25.220086580086566,frontal,Frontal operculum,40
+troy-opto-2021-08-04h,107.0,105.0,26.410562770562763,frontal,White matter,40
+troy-opto-2021-08-04i,107.0,105.0,26.886753246753234,frontal,White matter,5
+troy-opto-2021-08-04j,107.0,105.0,29.718059163059152,frontal,Area 44,5
+troy-opto-2021-08-04k,107.0,105.0,30.67044011544011,frontal,Area 44,40
+troy-opto-2021-08-04l,107.0,105.0,32.57520202020201,frontal,Area 44,40
+troy-opto-2021-08-04m,107.0,105.0,32.57520202020201,frontal,Area 44,5
+troy-opto-2021-08-06a,108.0,103.0,14.669927849927829,auditory,Auditory core/belt,5
+troy-opto-2021-08-06b,108.0,103.0,14.669927849927829,auditory,Auditory core/belt,40
+troy-opto-2021-08-06c,108.0,103.0,15.384213564213542,auditory,Auditory core/belt,40
+troy-opto-2021-08-11a,113.0,100.0,13.758383838383825,auditory,Auditory core/belt,5
+troy-opto-2021-08-11b,113.0,100.0,13.520288600288586,auditory,Auditory core/belt,40
+troy-opto-2021-08-11c,113.0,100.0,13.996479076479062,auditory,Auditory core/belt,40
+troy-opto-2021-08-11d,113.0,100.0,15.186955266955252,auditory,White matter,5
+troy-opto-2021-08-11e,113.0,100.0,19.116219336219324,frontal,SII / SI,5
+troy-opto-2021-08-11f,113.0,100.0,18.878124098124083,frontal,SII / SI,40
+troy-opto-2021-08-11g,113.0,100.0,33.403751803751796,frontal,Premotor (PMv/F5),5
+troy-opto-2021-08-11h,113.0,100.0,33.16565656565656,frontal,Premotor (PMv/F5),40
+troy-opto-2021-08-13a,110.0,98.0,14.910750360750345,auditory,Auditory core/belt,40
+troy-opto-2021-08-13b,110.0,98.0,16.10122655122654,auditory,White matter,40
+troy-opto-2021-08-13c,110.0,98.0,15.863131313131298,auditory,White matter,5
+troy-opto-2021-08-13e,110.0,98.0,24.677200577200566,frontal,SII / SI,5
+troy-opto-2021-08-13f,110.0,98.0,24.43910533910533,frontal,SII / SI,5
+troy-opto-2021-08-13h,110.0,106.0,29.3551948051948,frontal,Area 44,5
+troy-opto-2021-08-13k,110.0,98.0,32.69034632034631,frontal,Premotor (PMv/F5),40
+troy-opto-2021-08-16a,112.0,101.0,13.65177489177487,auditory,Auditory core/belt,40
+troy-opto-2021-08-16b,112.0,101.0,14.127965367965345,auditory,Auditory core/belt,5
+troy-opto-2021-08-16c,112.0,101.0,15.794632034632013,auditory,White matter,5
+troy-opto-2021-08-16d,112.0,101.0,15.556536796536774,auditory,White matter,40
+troy-opto-2021-08-16e,112.0,101.0,24.852215007214994,frontal,White matter,5
+troy-opto-2021-08-16f,112.0,101.0,24.61411976911976,frontal,White matter,40
+troy-opto-2021-08-16g,112.0,101.0,32.69575757575757,frontal,Premotor (PMv/F5),40
+troy-opto-2021-08-16h,112.0,101.0,32.21956709956709,frontal,Premotor (PMv/F5),5
+troy-opto-2021-08-18a,110.0,103.0,12.526132756132734,auditory,Auditory core/belt,40
+troy-opto-2021-08-18b,110.0,103.0,13.00232323232321,auditory,Auditory core/belt,5
+troy-opto-2021-08-18c,110.0,103.0,14.668989898989878,auditory,Auditory core/belt,5
+troy-opto-2021-08-18e,110.0,103.0,20.99869408369407,frontal,SII / SI,5
+troy-opto-2021-08-18f,110.0,103.0,19.57012265512264,frontal,SII / SI,5
+troy-opto-2021-08-18g,110.0,103.0,20.046313131313113,frontal,SII / SI,40
+troy-opto-2021-08-18h,110.0,103.0,31.508903318903307,frontal,Premotor (PMv/F5),40
+troy-opto-2021-08-20a,108.0,101.0,12.776940836940817,auditory,Auditory core/belt,5
+troy-opto-2021-08-20b,108.0,101.0,12.538845598845578,auditory,Auditory core/belt,40
+troy-opto-2021-08-20c,108.0,101.0,11.586464646464627,auditory,Auditory core/belt,40
+troy-opto-2021-08-20d,108.0,101.0,12.300750360750339,auditory,Auditory core/belt,5
+troy-opto-2021-08-20e,108.0,101.0,24.203694083694067,frontal,SII / SI,5
+troy-opto-2021-08-20f,108.0,101.0,24.203694083694067,frontal,SII / SI,5
+troy-opto-2021-08-25a,107.0,101.0,26.88991702741702,frontal,Frontal operculum,40
+troy-opto-2021-08-25d,107.0,101.0,25.46134559884559,frontal,Frontal operculum,5
+troy-opto-2021-08-25f,112.0,90.0,18.318023088023068,auditory,White matter,40
+troy-opto-2021-08-27e,112.0,90.0,31.768023088023075,frontal,White matter,40
+troy-opto-2021-09-01a,110.0,101.0,13.652669552669533,auditory,Auditory core/belt,40
+troy-opto-2021-09-01b,110.0,101.0,13.652669552669533,auditory,Auditory core/belt,5
+troy-opto-2021-09-01c,110.0,101.0,12.224098124098106,auditory,White matter,5
+troy-opto-2021-09-01d,110.0,101.0,11.986002886002865,auditory,White matter,40
+troy-opto-2021-09-01e,110.0,101.0,23.64812409812409,frontal,SII / SI,5
+troy-opto-2021-09-01f,110.0,101.0,32.61637806637806,frontal,Premotor (PMv/F5),5
+troy-opto-2021-09-03a,110.0,101.0,13.992795815295796,auditory,Auditory core/belt,40
+troy-opto-2021-09-03b,110.0,101.0,13.992795815295796,auditory,Auditory core/belt,5
+troy-opto-2021-09-03c,110.0,101.0,13.040414862914844,auditory,Auditory core/belt,5
+troy-opto-2021-09-03d,110.0,101.0,13.040414862914844,auditory,Auditory core/belt,40
+troy-opto-2021-09-03e,110.0,101.0,23.406861471861458,frontal,SII / SI,5
+troy-opto-2021-09-03f,110.0,101.0,23.16876623376622,frontal,SII / SI,40
+troy-opto-2021-09-03g,110.0,101.0,32.37647907647907,frontal,Premotor (PMv/F5),40
+troy-opto-2021-09-03h,110.0,101.0,32.614574314574305,frontal,Premotor (PMv/F5),5
+troy-opto-2021-09-06a,107.0,101.0,27.12800144300143,frontal,Frontal operculum,5
+troy-opto-2021-09-06b,107.0,101.0,27.12800144300143,frontal,Frontal operculum,40
+troy-opto-2021-09-06c,107.0,101.0,27.842287157287146,frontal,White matter,40
+troy-opto-2021-09-06d,107.0,101.0,27.842287157287146,frontal,White matter,5
+troy-opto-2021-09-08a,112.0,100.0,15.35155844155842,auditory,White matter,5
+troy-opto-2021-09-08b,112.0,100.0,14.161082251082231,auditory,Auditory core/belt,40
+troy-opto-2021-09-08c,112.0,100.0,14.161082251082231,auditory,Auditory core/belt,40
+troy-opto-2021-09-09a,110.0,101.0,14.742950937950916,auditory,Auditory core/belt,5
+troy-opto-2021-09-09b,110.0,101.0,14.742950937950916,auditory,Auditory core/belt,40
+troy-opto-2021-09-09c,110.0,101.0,13.314379509379485,auditory,Auditory core/belt,40
+troy-opto-2021-09-09d,110.0,101.0,13.552474747474726,auditory,Auditory core/belt,5
+troy-opto-2021-09-13a,107.0,101.0,26.969725829725824,frontal,Frontal operculum,5
+troy-opto-2021-09-13b,107.0,101.0,27.207821067821058,frontal,Frontal operculum,40
+troy-opto-2021-09-15a,107.0,101.0,27.207821067821058,frontal,Frontal operculum,5
+troy-opto-2021-09-15c,107.0,101.0,26.969725829725824,frontal,Frontal operculum,40
+troy-opto-2021-09-15f,107.0,101.0,26.969725829725824,frontal,Frontal operculum,5
+troy-opto-2021-09-15g,107.0,101.0,26.969725829725824,frontal,Frontal operculum,40
+troy-opto-2021-09-22a,110.0,101.0,21.73705627705626,frontal,SII / SI,40
+troy-opto-2021-09-22b,110.0,101.0,21.73705627705626,frontal,SII / SI,5
+troy-opto-2021-09-22c,110.0,101.0,20.30848484848483,frontal,SII / SI,5
+troy-opto-2021-09-22d,110.0,101.0,20.30848484848483,frontal,SII / SI,40
+troy-opto-2021-09-24c,108.0,101.0,14.43183261183259,auditory,Auditory core/belt,5
+troy-opto-2021-09-24d,108.0,101.0,14.43183261183259,auditory,Auditory core/belt,40
+troy-opto-2021-09-24e,108.0,101.0,24.43910533910533,frontal,Frontal operculum,40
+troy-opto-2021-09-24f,108.0,101.0,24.43910533910533,frontal,Frontal operculum,5
+troy-opto-2021-09-24g,108.0,101.0,34.11437229437229,frontal,White matter,5
+troy-opto-2021-09-24h,108.0,101.0,34.11437229437229,frontal,White matter,40
+troy-opto-2021-10-01a,110.0,103.0,17.84453102453101,auditory,SII / SI,5
+troy-opto-2021-10-01b,110.0,103.0,17.84453102453101,auditory,SII / SI,40
+troy-opto-2021-10-01c,110.0,103.0,17.84453102453101,auditory,SII / SI,5
+troy-opto-2021-10-01d,110.0,103.0,16.17786435786434,auditory,White matter,5
+troy-opto-2021-10-01e,110.0,103.0,16.17786435786434,auditory,White matter,40
+troy-opto-2021-10-01g,110.0,103.0,25.227301587301575,frontal,White matter,5
+troy-opto-2021-10-04a,110.0,103.0,16.15792207792206,auditory,White matter,40
+troy-opto-2021-10-04b,110.0,103.0,16.872207792207774,auditory,SII / SI,40
+troy-opto-2021-10-04c,110.0,103.0,16.3960173160173,auditory,SII / SI,5
+troy-opto-2021-10-08a,107.0,101.0,26.88990620490619,frontal,Frontal operculum,40
+troy-opto-2021-10-08b,107.0,101.0,26.88990620490619,frontal,Frontal operculum,5
+troy-opto-2021-10-08c,107.0,101.0,28.556572871572858,frontal,White matter,5
+troy-opto-2021-10-08d,107.0,101.0,27.12800144300143,frontal,Frontal operculum,40
+troy-opto-2021-10-11a,110.0,101.0,23.82911255411254,frontal,SII / SI,5
+troy-opto-2021-10-11b,110.0,101.0,23.591017316017307,frontal,SII / SI,40
+troy-opto-2021-10-11c,110.0,101.0,25.25768398268397,frontal,White matter,40
+troy-opto-2021-10-11d,110.0,101.0,24.067207792207782,frontal,SII / SI,5
+troy-opto-2021-10-13a,112.0,88.0,26.4980808080808,frontal,White matter,5
+troy-opto-2021-10-13b,112.0,88.0,27.212366522366516,frontal,White matter,40
+troy-opto-2021-10-13d,112.0,88.0,32.68401154401154,frontal,Premotor (PMv/F5),5
+troy-opto-2021-10-13e,112.0,88.0,32.68401154401154,frontal,Premotor (PMv/F5),40
+troy-opto-2021-10-15a,107.0,101.0,26.131637806637794,frontal,Frontal operculum,5
+troy-opto-2021-10-15b,107.0,101.0,26.131637806637794,frontal,Frontal operculum,40
+troy-opto-2021-10-15c,107.0,101.0,26.845923520923506,frontal,Frontal operculum,40
+troy-opto-2021-10-15d,107.0,101.0,26.36973304473303,frontal,Frontal operculum,5
+troy-opto-2021-10-18b,110.0,103.0,13.67220057720056,auditory,Auditory core/belt,40
+troy-opto-2021-10-18c,110.0,103.0,13.434105339105319,auditory,Auditory core/belt,40
+troy-opto-2021-10-18d,110.0,103.0,13.434105339105319,auditory,Auditory core/belt,5
+troy-opto-2021-10-22a,108.0,103.0,13.486240981240961,auditory,Auditory core/belt,5
+troy-opto-2021-10-22b,108.0,103.0,14.91481240981239,auditory,Auditory core/belt,40
+troy-opto-2021-10-22c,108.0,103.0,13.248145743145724,auditory,Auditory core/belt,5
+troy-opto-2021-10-22g,108.0,103.0,13.248145743145724,auditory,Auditory core/belt,40
+troy-opto-2021-10-25a,110.0,103.0,13.513924963924943,auditory,Auditory core/belt,5
+troy-opto-2021-10-25b,110.0,103.0,13.513924963924943,auditory,Auditory core/belt,40
+troy-opto-2021-10-25c,110.0,103.0,13.752020202020182,auditory,Auditory core/belt,40
+troy-opto-2021-10-25d,110.0,103.0,13.752020202020182,auditory,Auditory core/belt,5
+troy-opto-2021-10-27b,110.0,103.0,29.982871572871566,frontal,Premotor (PMv/F5),40
+troy-opto-2021-11-01b,112.0,85.0,19.50307359307358,auditory,Auditory core/belt,40
+troy-opto-2021-11-17a,110.0,101.0,13.864498556998539,auditory,Auditory core/belt,5
+troy-opto-2021-11-17b,110.0,101.0,14.102593795093778,auditory,Auditory core/belt,40
+troy-opto-2021-11-17c,110.0,101.0,15.531165223665207,auditory,Auditory core/belt,40
+troy-opto-2021-11-17d,110.0,101.0,15.769260461760446,auditory,Auditory core/belt,5
+troy-opto-2021-11-22a,110.0,103.0,14.512106782106763,auditory,Auditory core/belt,5
+troy-opto-2021-11-22b,110.0,103.0,14.274011544011522,auditory,Auditory core/belt,40
+troy-opto-2021-11-22d,110.0,103.0,13.083535353535332,auditory,Auditory core/belt,40
+troy-opto-2021-11-22e,110.0,103.0,12.845440115440095,auditory,Auditory core/belt,5
+troy-opto-2022-02-02c,107.0,101.0,30.385151515151513,frontal,White matter,5
+troy-opto-2022-02-02d,107.0,101.0,30.623246753246747,frontal,White matter,40
+troy-opto-2022-02-02e,107.0,101.0,28.798759018759014,frontal,White matter,5
+troy-opto-2022-02-04a,110.0,103.0,12.447705627705602,auditory,Auditory core/belt,5
+troy-opto-2022-02-04b,110.0,103.0,12.447705627705602,auditory,Auditory core/belt,40
+troy-opto-2022-02-09a,110.0,103.0,11.739769119769097,auditory,Auditory core/belt,5
+troy-opto-2022-02-09b,110.0,103.0,12.930245310245287,auditory,Auditory core/belt,40
+troy-opto-2022-02-09c,110.0,103.0,13.168340548340527,auditory,Auditory core/belt,40
+troy-opto-2022-02-16b,105.0,101.0,33.64451659451658,frontal,Premotor (PMv/F5),40

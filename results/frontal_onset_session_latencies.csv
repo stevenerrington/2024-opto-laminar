@@ -1,0 +1,175 @@
+session,date,condition,fibre,role,onset_ms,peak_ms,peak_z,n_good_derivations
+troy-opto-2021-07-12a,2021-07-12,blue 5 Hz,superficial,frontal,,295.0,2.473666834080009,15
+troy-opto-2021-07-12a,2021-07-12,blue 5 Hz,superficial,laser (AC),4.0,66.0,8.351209452259733,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,superficial,frontal,,15.0,2.5172185143805152,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,superficial,laser (AC),3.0,7.0,12.055464207140457,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,deep,frontal,,59.0,2.4192271201213598,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,deep,laser (AC),,29.0,4.386858435211283,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,deep,frontal,,206.0,2.916617467850997,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,deep,laser (AC),3.0,9.0,33.37904244496739,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,deep,frontal,,216.0,2.6105382853693557,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,deep,laser (AC),3.0,11.0,23.496441457635278,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,deep,frontal,,194.0,2.3732441290480475,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,deep,laser (AC),3.0,14.0,16.504804175098812,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,deep,frontal,,272.0,2.447681878907974,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,deep,laser (AC),5.0,19.0,12.259451082286844,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,superficial,frontal,90.0,203.0,7.354576157093279,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,superficial,laser (AC),3.0,5.0,22.23655157365551,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,superficial,frontal,54.0,105.0,6.002537325468268,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,superficial,laser (AC),3.0,6.0,22.288842694587153,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,deep,frontal,52.0,60.0,8.37094126812145,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,deep,laser (AC),3.0,153.0,17.117501659168667,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,deep,frontal,,86.0,4.374114468304964,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,deep,laser (AC),3.0,204.0,30.48714402603624,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,deep,frontal,,150.0,2.998031314665249,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,deep,laser (AC),3.0,7.0,19.972183325754692,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,deep,frontal,20.0,71.0,8.815304429537747,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,deep,laser (AC),3.0,3.0,18.512672008428755,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,deep,frontal,66.0,70.0,5.372431794854833,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,deep,laser (AC),3.0,204.0,42.313466663644896,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,superficial,frontal,,68.0,4.997793454404875,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,superficial,laser (AC),3.0,204.0,62.19083586606437,12
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,superficial,frontal,63.0,68.0,6.380363423183529,14
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,superficial,laser (AC),3.0,7.0,25.487446041260235,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,deep,frontal,4.0,135.0,8.742225278900218,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,deep,laser (AC),3.0,204.0,20.48381766228436,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,deep,frontal,55.0,79.0,15.94381424540627,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,deep,laser (AC),3.0,204.0,19.186387461716286,14
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,deep,frontal,63.0,78.0,14.436205427214668,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,deep,laser (AC),3.0,203.0,34.90197988942191,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,deep,frontal,53.0,137.0,6.8663059157255315,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,deep,laser (AC),3.0,4.0,36.16757489785742,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,deep,frontal,44.0,55.0,12.620567279468485,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,deep,laser (AC),3.0,30.0,18.820308045097722,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,deep,frontal,53.0,59.0,9.159382166549126,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,deep,laser (AC),3.0,13.0,10.101942520752457,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,superficial,frontal,,146.0,3.426484926372983,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,superficial,laser (AC),,215.0,3.4493359912202473,14
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,superficial,frontal,,121.0,2.4555651415909185,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,superficial,laser (AC),,280.0,3.0162980071426473,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,deep,frontal,138.0,150.0,5.835745714380706,14
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,deep,laser (AC),3.0,6.0,28.23043969364129,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,deep,frontal,,154.0,1.9803269701131707,14
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,deep,laser (AC),3.0,6.0,37.592005059580764,14
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,superficial,frontal,166.0,170.0,5.613067512913359,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,superficial,laser (AC),3.0,6.0,59.44138609382103,12
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,superficial,frontal,,246.0,2.3118238411994545,14
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,superficial,laser (AC),,113.0,1.657851993688047,11
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,deep,frontal,122.0,127.0,9.03313976157823,12
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,deep,laser (AC),3.0,18.0,10.164077326295995,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,deep,frontal,,265.0,1.1720750845109453,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,deep,laser (AC),3.0,13.0,12.14622617231236,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,superficial,frontal,,294.0,2.5771304833768585,14
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,superficial,laser (AC),3.0,5.0,36.281357700554494,14
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,superficial,frontal,118.0,123.0,5.229007501041748,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,superficial,laser (AC),3.0,6.0,22.09002089684281,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,deep,frontal,14.0,77.0,9.998590730718945,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,deep,laser (AC),3.0,5.0,20.627642514218238,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,superficial,frontal,152.0,161.0,5.860938297581827,14
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,superficial,laser (AC),3.0,9.0,31.662203043024157,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,superficial,frontal,,278.0,3.5177997486450763,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,superficial,laser (AC),3.0,205.0,33.24331867089556,14
+troy-opto-2021-08-13d,2021-08-13,red 5 Hz,deep,frontal,155.0,167.0,9.886901007598551,15
+troy-opto-2021-08-13d,2021-08-13,red 5 Hz,deep,laser (AC),4.0,136.0,18.13192873521737,14
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,superficial,frontal,,123.0,4.455010492681897,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,superficial,laser (AC),3.0,10.0,6.8825066982552245,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,superficial,frontal,,271.0,1.582497212613625,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,superficial,laser (AC),3.0,107.0,14.733823129909311,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,deep,frontal,,208.0,2.7867539498366427,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,deep,laser (AC),6.0,199.0,14.512275241924147,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,deep,frontal,92.0,95.0,4.73080432619881,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,deep,laser (AC),5.0,39.0,8.557462759858831,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,superficial,frontal,68.0,118.0,9.437398794942888,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,superficial,laser (AC),3.0,5.0,46.892040981847984,14
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,superficial,frontal,3.0,219.0,11.068027309705759,14
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,superficial,laser (AC),3.0,205.0,87.20646904259644,11
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,deep,frontal,,97.0,1.7762633531780019,14
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,deep,laser (AC),3.0,204.0,34.94109679486407,14
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,deep,frontal,,295.0,2.9235845501429387,14
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,deep,laser (AC),3.0,3.0,16.192345813745966,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,superficial,frontal,,72.0,1.3438313457860318,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,superficial,laser (AC),3.0,9.0,9.33547954050108,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,superficial,frontal,,224.0,4.440911232990737,14
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,superficial,laser (AC),3.0,3.0,8.618144965506016,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,deep,frontal,60.0,86.0,13.160994951450443,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,deep,laser (AC),3.0,144.0,24.50941182145448,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,superficial,frontal,97.0,212.0,9.433334392729503,14
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,superficial,laser (AC),3.0,208.0,28.901834898688787,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,superficial,frontal,,20.0,3.321327810424555,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,superficial,laser (AC),3.0,8.0,23.929360416509006,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,deep,frontal,,104.0,3.1510931112603764,14
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,deep,laser (AC),3.0,6.0,17.005870317588716,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,deep,frontal,,296.0,2.5471992444327745,14
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,deep,laser (AC),3.0,205.0,19.782195790025973,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,deep,frontal,,201.0,3.6242142020856782,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,deep,laser (AC),3.0,207.0,14.920054443198348,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,superficial,frontal,,219.0,4.850102187724035,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,superficial,laser (AC),6.0,38.0,15.134051414416273,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,superficial,frontal,,21.0,2.213478802175728,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,superficial,laser (AC),7.0,34.0,15.852838695696363,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,deep,frontal,,208.0,5.41538495023628,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,deep,laser (AC),3.0,11.0,33.52349433534916,14
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,deep,frontal,111.0,116.0,5.297114704159987,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,deep,laser (AC),3.0,11.0,33.22275501491675,14
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,superficial,frontal,,209.0,2.6016797184368508,14
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,superficial,laser (AC),,87.0,3.259539126262857,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,superficial,frontal,,95.0,1.5389546927514612,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,superficial,laser (AC),,29.0,6.858651706105381,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,deep,frontal,,241.0,1.8282895434592839,14
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,deep,laser (AC),,36.0,2.4458060600424925,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,superficial,frontal,95.0,125.0,8.694479940912291,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,superficial,laser (AC),3.0,7.0,41.09084650743578,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,deep,frontal,,122.0,5.906576818971098,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,deep,laser (AC),3.0,11.0,37.72016365776943,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,deep,frontal,80.0,132.0,7.879979889123814,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,deep,laser (AC),3.0,14.0,26.45996629100437,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,superficial,frontal,3.0,107.0,12.223949243590473,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,superficial,laser (AC),3.0,33.0,11.547880976286587,14
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,superficial,frontal,66.0,112.0,7.738778791381233,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,superficial,laser (AC),3.0,10.0,14.342026626636121,12
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,deep,frontal,70.0,120.0,7.629577695805625,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,deep,laser (AC),3.0,10.0,21.271358408639397,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,deep,frontal,94.0,121.0,10.146634920898942,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,deep,laser (AC),3.0,132.0,21.873067627195105,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,superficial,frontal,,241.0,2.037209148895914,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,superficial,laser (AC),,137.0,2.603852414777142,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,superficial,frontal,,117.0,2.2161874720609154,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,superficial,laser (AC),,48.0,2.1558599881887224,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,deep,frontal,81.0,113.0,5.91328481746721,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,deep,laser (AC),4.0,87.0,8.10661259843595,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,deep,frontal,38.0,119.0,13.094863905177789,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,deep,laser (AC),10.0,150.0,12.747541936480243,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,deep,frontal,,200.0,4.895545189411897,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,deep,laser (AC),3.0,7.0,31.08355232704767,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,deep,frontal,,134.0,3.7440748070476837,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,deep,laser (AC),3.0,7.0,24.35840920591823,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,superficial,frontal,58.0,115.0,7.011562958031812,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,superficial,laser (AC),3.0,10.0,15.360027567498221,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,superficial,frontal,,64.0,3.776677719676729,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,superficial,laser (AC),3.0,18.0,21.68986429015633,12
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,deep,frontal,,176.0,2.562062428510835,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,deep,laser (AC),,80.0,2.1694724200800586,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,deep,frontal,,28.0,1.8564849066260067,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,deep,laser (AC),,190.0,3.29857720416926,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,deep,frontal,,116.0,2.8751961038606284,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,deep,laser (AC),16.0,196.0,11.894502170722415,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,deep,frontal,,46.0,2.435674317330702,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,deep,laser (AC),,11.0,1.9269400328855393,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,deep,frontal,,60.0,3.364308373281117,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,deep,laser (AC),55.0,59.0,5.795119641276897,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,deep,frontal,,66.0,1.6768453735828188,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,deep,laser (AC),,108.0,2.9833101794077805,14
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,deep,frontal,,163.0,1.8925326166213075,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,deep,laser (AC),,6.0,2.0753605058561497,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,deep,frontal,,44.0,3.1456120383867736,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,deep,laser (AC),3.0,109.0,13.940035693167198,12
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,deep,frontal,62.0,72.0,7.917010331959526,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,deep,laser (AC),3.0,7.0,9.314866594432281,13
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,deep,frontal,,272.0,2.340499101741011,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,deep,laser (AC),3.0,153.0,16.265349422914863,11
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,deep,frontal,,20.0,1.461652873344953,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,deep,laser (AC),3.0,10.0,14.217718923191475,12
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,superficial,frontal,,42.0,3.607668692033916,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,superficial,laser (AC),,58.0,2.4056772567736173,11
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,superficial,frontal,,51.0,3.0158479946205903,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,superficial,laser (AC),96.0,286.0,7.631856772472057,13

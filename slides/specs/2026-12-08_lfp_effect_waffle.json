@@ -1,0 +1,41 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-05",
+  "title": "Blue light changes AC power on most contacts; frontal rarely",
+  "figure": "lfp_effect_waffle.png",
+  "figure_caption": "One square = one session. Coloured if ≥ 1 contact showed a significant increase in power at the stimulation frequency; number and shade = contacts with the effect (of 15); grey = no effect. Top: AC (stimulated probe); bottom: frontal (recorded probe).",
+  "results": [
+    "AC, blue: an effect in 38/42 sessions at 5 Hz (median 12.5 of 15 contacts) and 35/41 at 40 Hz (median 14)",
+    "AC, red: an effect in 1/7 (5 Hz) and 1/4 (40 Hz) sessions, on 3–4 contacts",
+    "Frontal, blue: an effect in 5/42 sessions at 5 Hz, mostly on 1 contact (two sessions with 5 and 7); 0/41 at 40 Hz",
+    "Frontal, red: 0/11 sessions",
+    "Counts increases only; the AC effect includes the light artefact"
+  ],
+  "method": "Power at the stimulation frequency, stim 200–700 ms vs baseline −600 to −100 ms (multitaper, bipolar). Contact: Wilcoxon across trains, BH-FDR over the probe's contacts, q < .05 and increase.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 09:12 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/lfp_{bandpower_extract, power_blue_vs_red, effect_waffle}.py"
+    ],
+    [
+      "Data",
+      "Mnemosyne:/Data/2025_macaque_opto · results/opto_log_curated.csv"
+    ],
+    [
+      "Outputs",
+      "results/lfp_bluered_penetration.csv · results/figures/lfp_effect_waffle.png"
+    ]
+  ]
+}

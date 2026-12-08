@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-06",
+  "title": "AC LFP examples: whole-probe effects are artefact-like; red shows some too",
+  "figure": "ac_lfp_examples_by_extent.png",
+  "figure_caption": "Mean bipolar LFP, all 15 channels of the AC (stimulated) probe; coloured = significant stim-frequency power increase; dB change at right; arrow = light site. Sessions: 2021-10-25a/b, 2021-09-24b/a, 2021-09-09e, 2021-07-12c.",
+  "results": [
+    "15/15 contacts (blue, 10-25a/b): large square, pulse-locked signal on every channel, peaking and reversing at the light site (sites 8–10)",
+    "4/15 contacts (blue, 09-24b/a): ~5× smaller, only superficial sites 1–6, matching the superficial fibre",
+    "Red (09-09e, 07-12c): pulse-locked deflections at the light site; likely smaller photoelectric artefact (red drove no AC MUA)",
+    "Contact counts from total LFP power mostly track artefact spread"
+  ],
+  "method": "Mean bipolar LFP per derivation (−500 to 1500 ms around train onset). Significance: stim-frequency power, stim 200–700 ms vs baseline, Wilcoxon across trains, BH-FDR (q < .05).",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 09:30 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/ac_lfp_examples_by_extent.py · analysis/lfp_power_blue_vs_red.py"
+    ],
+    [
+      "Data",
+      "Mnemosyne:/Data/2025_macaque_opto · results/lfp_bluered_channel_stats.csv"
+    ],
+    [
+      "Outputs",
+      "results/figures/ac_lfp_examples_by_extent.png · slides/example_sessions_log.csv"
+    ]
+  ]
+}

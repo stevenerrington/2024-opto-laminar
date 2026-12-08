@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-08",
+  "title": "19 sessions have responsive AC and frontal MUA; frontal is onset-dominated",
+  "figure": "mua_responsive_pairs.png",
+  "figure_caption": "Each panel: one session with responsive AC (blue, left axis) and frontal (red, right axis) MUA sites; thin = single frontal sites. Last panel: average across sessions (normalised).",
+  "results": [
+    "19/77 blue sessions (11 days) have ≥ 1 responsive AC and frontal site: 221 site pairs; 0/9 red",
+    "13/19 are AC → area 44, 6 AC → premotor; most pairs come from 07-14, 07-19, 09-03, 09-09, 10-18, 10-25",
+    "AC follows the light throughout the train; frontal peaks at ~60–100 ms and returns to baseline by ~200–300 ms",
+    "Some 5 Hz sessions show frontal bursts after later pulses; some 40 Hz sessions an offset response"
+  ],
+  "method": "MUA: 500–5000 Hz, probe-median reference, −4×MAD crossings from raw 32 kHz .dat; z vs −500–0 ms baseline. Frontal responder = ≥ 1 site with a significant 50–200 ms increase (BH-FDR). AC responsive = ≥ 1.5× during the train (q < .01).",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:21 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/mua_contact_effects.py · analysis/mua_responsive_pairs_plot.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events)"
+    ],
+    [
+      "Outputs",
+      "results/mua_responsive_pairs.csv · results/figures/mua_responsive_pairs.png"
+    ]
+  ]
+}

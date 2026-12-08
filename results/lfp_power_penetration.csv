@@ -1,0 +1,1881 @@
+session,date,condition,role,measure,band,db,frac_up,frac_down,n_ch
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,induced,alpha,-0.16829336,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,induced,beta,0.066923454,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,induced,high gamma,0.26464233,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,induced,low gamma,0.2917894,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,induced,theta,-0.10273688,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,total,alpha,-0.16475253,0.0,0.06666666666666667,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,total,beta,0.07651244,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,total,high gamma,0.29225987,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,total,low gamma,0.83107704,0.6,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,laser,total,theta,0.013426468,0.0,0.0,15
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,induced,alpha,-0.059339434,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,induced,beta,-0.12296185,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,induced,high gamma,-0.028378896,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,induced,low gamma,-0.08393401,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,induced,theta,-0.3924381,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,total,alpha,-0.013658182,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,total,beta,-0.09961114,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,total,high gamma,-0.023229178,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,total,low gamma,-0.08020496,0.0,0.0,13
+troy-opto-2021-07-12b,2021-07-12,blue 40 Hz,recorded,total,theta,-0.27950948,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,induced,alpha,0.39520028,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,induced,beta,-0.042289604,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,induced,high gamma,-0.050081123,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,induced,low gamma,-0.17578475,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,induced,theta,0.74699754,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,total,alpha,0.37068617,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,total,beta,-0.09644531,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,total,high gamma,-0.023369193,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,total,low gamma,-0.010459645,0.13333333333333333,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,laser,total,theta,0.79741424,0.0,0.0,15
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,induced,alpha,0.14206456,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,induced,beta,0.05596265,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,induced,high gamma,0.02851021,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,induced,low gamma,-0.045154102,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,induced,theta,0.64245474,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,total,alpha,0.11871624,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,total,beta,0.08256964,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,total,high gamma,0.009585342,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,total,low gamma,-0.034017093,0.0,0.0,13
+troy-opto-2021-07-12c,2021-07-12,red 40 Hz,recorded,total,theta,0.6724333,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,induced,alpha,-1.3979424,0.0,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,induced,beta,-0.52094316,0.0,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,induced,high gamma,0.25000083,0.0,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,induced,low gamma,0.38073325,0.0,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,induced,theta,-1.8234177,0.0,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,total,alpha,-1.3203177,0.0,0.26666666666666666,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,total,beta,-0.49016577,0.0,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,total,high gamma,0.3108039,0.3333333333333333,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,total,low gamma,1.608354,0.8666666666666667,0.0,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,laser,total,theta,-1.4957964,0.0,0.06666666666666667,15
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,induced,alpha,0.0037177044,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,induced,beta,0.18234761,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,induced,high gamma,-0.04628264,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,induced,low gamma,-0.086704634,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,induced,theta,-0.23793676,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,total,alpha,0.062123053,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,total,beta,0.15665638,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,total,high gamma,-0.052363854,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,total,low gamma,-0.06709643,0.0,0.0,13
+troy-opto-2021-07-12d,2021-07-12,blue 40 Hz,recorded,total,theta,-0.2535875,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,induced,alpha,-0.8372221,0.0,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,induced,beta,-0.43980563,0.0,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,induced,high gamma,0.32587186,0.0,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,induced,low gamma,0.027420204,0.0,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,induced,theta,-1.0857788,0.0,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,total,alpha,0.12249984,0.2,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,total,beta,0.20748748,0.2,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,total,high gamma,0.35463536,0.26666666666666666,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,total,low gamma,0.24637765,0.2,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,laser,total,theta,0.11080961,0.2,0.0,15
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,induced,alpha,0.18472189,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,induced,beta,-0.028340854,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,induced,high gamma,0.061150186,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,induced,low gamma,-0.07893946,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,induced,theta,0.060459964,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,total,alpha,0.28825808,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,total,beta,-0.03564747,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,total,high gamma,0.05117108,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,total,low gamma,-0.102842115,0.0,0.0,13
+troy-opto-2021-07-12e,2021-07-12,blue 40 Hz,recorded,total,theta,0.109262995,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,induced,alpha,-1.0309247,0.0,0.26666666666666666,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,induced,beta,-0.2398745,0.0,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,induced,high gamma,0.37490392,0.13333333333333333,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,induced,low gamma,0.20376688,0.06666666666666667,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,induced,theta,-0.6508711,0.0,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,total,alpha,-0.3658959,0.13333333333333333,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,total,beta,0.048148192,0.13333333333333333,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,total,high gamma,0.3901344,0.13333333333333333,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,total,low gamma,0.25158757,0.06666666666666667,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,laser,total,theta,-0.17655171,0.2,0.0,15
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,induced,alpha,-0.1542345,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,induced,beta,-0.098370165,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,induced,high gamma,0.017962867,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,induced,low gamma,0.0021060894,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,induced,theta,-0.08140226,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,total,alpha,-0.202313,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,total,beta,-0.04920555,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,total,high gamma,0.012044076,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,total,low gamma,-0.014220934,0.0,0.0,13
+troy-opto-2021-07-12f,2021-07-12,blue 40 Hz,recorded,total,theta,0.037822485,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,induced,alpha,-0.010392439,0.0,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,induced,beta,0.02524452,0.0,0.13333333333333333,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,induced,high gamma,0.5895019,0.4666666666666667,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,induced,low gamma,0.2562227,0.0,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,induced,theta,0.11936956,0.0,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,total,alpha,0.19751786,0.06666666666666667,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,total,beta,0.1436977,0.0,0.06666666666666667,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,total,high gamma,0.5861933,0.4666666666666667,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,total,low gamma,0.30446532,0.0,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,laser,total,theta,0.4353659,0.06666666666666667,0.0,15
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,induced,alpha,-0.14879711,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,induced,beta,0.03658337,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,induced,high gamma,-0.032508336,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,induced,low gamma,0.17326383,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,induced,theta,-0.34781876,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,total,alpha,-0.08560647,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,total,beta,0.047877334,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,total,high gamma,-0.01276058,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,total,low gamma,0.15015462,0.0,0.0,13
+troy-opto-2021-07-12g,2021-07-12,blue 40 Hz,recorded,total,theta,-0.35819215,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,induced,alpha,-0.77980435,0.0,0.4666666666666667,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,induced,beta,-0.87048596,0.0,0.5333333333333333,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,induced,high gamma,0.16559003,0.3333333333333333,0.13333333333333333,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,induced,low gamma,-0.35419258,0.0,0.2,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,induced,theta,-0.8950898,0.0,0.4,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,total,alpha,6.9142127,0.8666666666666667,0.0,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,total,beta,2.3009768,0.8,0.0,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,total,high gamma,1.2912498,0.8,0.0,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,total,low gamma,1.2206314,0.7333333333333333,0.0,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,laser,total,theta,7.943795,1.0,0.0,15
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,induced,alpha,0.37452683,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,induced,beta,0.021896528,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,induced,high gamma,-0.29479074,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,induced,low gamma,-0.060667478,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,induced,theta,0.7213157,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,total,alpha,0.49418595,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,total,beta,-0.0053018336,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,total,high gamma,-0.27388823,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,total,low gamma,-0.04014645,0.0,0.0,13
+troy-opto-2021-07-14a,2021-07-14,blue 5 Hz,recorded,total,theta,0.8191848,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,induced,alpha,-2.0004508,0.0,0.8666666666666667,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,induced,beta,-1.2135979,0.0,0.9333333333333333,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,induced,high gamma,-0.10566622,0.06666666666666667,0.2,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,induced,low gamma,-0.49992436,0.0,0.3333333333333333,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,induced,theta,-1.9430058,0.0,0.8,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,total,alpha,-1.9062934,0.0,0.8,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,total,beta,-1.1902517,0.0,0.9333333333333333,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,total,high gamma,1.1355643,0.8,0.0,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,total,low gamma,6.028915,1.0,0.0,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,laser,total,theta,-1.7989348,0.0,0.6,15
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,induced,alpha,0.00027231185,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,induced,beta,0.12219633,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,induced,high gamma,0.1325812,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,induced,low gamma,0.1816188,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,induced,theta,0.08564226,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,total,alpha,0.03776141,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,total,beta,0.10228482,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,total,high gamma,0.12527476,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,total,low gamma,0.16561246,0.0,0.0,13
+troy-opto-2021-07-14b,2021-07-14,blue 40 Hz,recorded,total,theta,0.15530884,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,induced,alpha,-2.011844,0.0,0.7333333333333333,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,induced,beta,-1.0967746,0.0,0.7333333333333333,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,induced,high gamma,0.50112116,0.5333333333333333,0.2,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,induced,low gamma,1.1106281,0.6,0.06666666666666667,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,induced,theta,-3.1133888,0.0,0.8,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,total,alpha,-1.4282833,0.0,0.6666666666666666,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,total,beta,-0.8139633,0.0,0.5333333333333333,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,total,high gamma,2.508645,0.7333333333333333,0.0,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,total,low gamma,12.7210045,1.0,0.0,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,laser,total,theta,-1.7561085,0.2,0.4666666666666667,15
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,induced,alpha,-0.084458694,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,induced,beta,-0.057392176,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,induced,high gamma,0.04528357,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,induced,low gamma,0.035088673,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,induced,theta,-1.3461051,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,total,alpha,-0.12676752,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,total,beta,-0.10925739,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,total,high gamma,0.032055594,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,total,low gamma,0.07041217,0.0,0.0,13
+troy-opto-2021-07-14c,2021-07-14,blue 40 Hz,recorded,total,theta,-1.2188233,0.0,0.0,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,induced,alpha,0.5463043,0.26666666666666666,0.26666666666666666,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,induced,beta,-0.48112047,0.2,0.3333333333333333,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,induced,high gamma,1.034399,0.6,0.06666666666666667,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,induced,low gamma,-0.44943547,0.2,0.26666666666666666,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,induced,theta,1.0754012,0.26666666666666666,0.26666666666666666,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,total,alpha,10.656304,1.0,0.0,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,total,beta,7.0310493,0.9333333333333333,0.0,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,total,high gamma,4.244445,0.9333333333333333,0.06666666666666667,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,total,low gamma,4.9527574,0.8666666666666667,0.0,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,laser,total,theta,12.145674,1.0,0.0,15
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,induced,alpha,0.41976196,0.0,0.0,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,induced,beta,-0.040728062,0.0,0.07692307692307693,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,induced,high gamma,-0.26024467,0.0,0.3076923076923077,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,induced,low gamma,-0.44047508,0.0,0.23076923076923078,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,induced,theta,0.56910074,0.0,0.0,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,total,alpha,0.49493027,0.0,0.0,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,total,beta,-0.06949729,0.0,0.07692307692307693,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,total,high gamma,-0.2334752,0.0,0.3076923076923077,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,total,low gamma,-0.4197266,0.0,0.3076923076923077,13
+troy-opto-2021-07-14d,2021-07-14,blue 5 Hz,recorded,total,theta,0.65028656,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,induced,alpha,-0.057186276,0.0,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,induced,beta,-0.05280875,0.0,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,induced,high gamma,0.23309164,0.2,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,induced,low gamma,0.11996941,0.0,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,induced,theta,-0.18862687,0.0,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,total,alpha,1.4138424,0.6,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,total,beta,0.7099337,0.4666666666666667,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,total,high gamma,0.5387216,0.6666666666666666,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,total,low gamma,0.7943975,0.5333333333333333,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,laser,total,theta,1.7508857,0.5333333333333333,0.0,15
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,induced,alpha,-0.18738343,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,induced,beta,-0.10765381,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,induced,high gamma,-0.03460545,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,induced,low gamma,-0.017208612,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,induced,theta,-0.4261381,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,total,alpha,-0.20590441,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,total,beta,-0.08873193,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,total,high gamma,-0.04101132,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,total,low gamma,-0.012141427,0.0,0.0,13
+troy-opto-2021-07-16a,2021-07-16,blue 5 Hz,recorded,total,theta,-0.41758698,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,induced,alpha,-1.0999825,0.0,0.5333333333333333,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,induced,beta,0.08122331,0.0,0.2,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,induced,high gamma,1.8235492,1.0,0.0,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,induced,low gamma,2.1451523,0.9333333333333333,0.0,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,induced,theta,-0.71222293,0.06666666666666667,0.3333333333333333,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,total,alpha,-0.6829599,0.0,0.3333333333333333,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,total,beta,0.13272533,0.06666666666666667,0.13333333333333333,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,total,high gamma,6.4309187,1.0,0.0,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,total,low gamma,17.514526,1.0,0.0,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,laser,total,theta,0.574312,0.3333333333333333,0.06666666666666667,15
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,induced,alpha,-0.53775734,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,induced,beta,-0.002559064,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,induced,high gamma,0.04052996,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,induced,low gamma,-0.09547644,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,induced,theta,-0.13338028,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,total,alpha,-0.56568956,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,total,beta,0.02250329,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,total,high gamma,0.038923223,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,total,low gamma,-0.10498674,0.0,0.0,13
+troy-opto-2021-07-19a,2021-07-19,blue 40 Hz,recorded,total,theta,-0.1509474,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,induced,alpha,-0.039033353,0.26666666666666666,0.2,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,induced,beta,0.28861266,0.4,0.2,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,induced,high gamma,3.07397,0.9333333333333333,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,induced,low gamma,0.6782179,0.5333333333333333,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,induced,theta,-0.07210869,0.26666666666666666,0.13333333333333333,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,total,alpha,17.881458,1.0,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,total,beta,14.245365,0.9333333333333333,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,total,high gamma,5.86911,1.0,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,total,low gamma,9.404142,0.9333333333333333,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,laser,total,theta,19.866104,1.0,0.0,15
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,induced,alpha,-0.20223977,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,induced,beta,-0.035338208,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,induced,high gamma,0.04420904,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,induced,low gamma,-0.14608191,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,induced,theta,-0.25208446,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,total,alpha,-0.14781624,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,total,beta,-0.032937642,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,total,high gamma,0.033203006,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,total,low gamma,-0.08060683,0.0,0.0,13
+troy-opto-2021-07-19b,2021-07-19,blue 5 Hz,recorded,total,theta,-0.17814237,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,induced,alpha,1.3132939,0.26666666666666666,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,induced,beta,0.12474205,0.4666666666666667,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,induced,high gamma,2.4348018,0.7333333333333333,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,induced,low gamma,1.1936728,0.5333333333333333,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,induced,theta,1.8376913,0.3333333333333333,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,total,alpha,11.278329,0.9333333333333333,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,total,beta,7.528387,0.7333333333333333,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,total,high gamma,5.981651,0.8,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,total,low gamma,7.537612,0.8666666666666667,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,laser,total,theta,13.026095,0.9333333333333333,0.0,15
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,induced,alpha,0.3517244,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,induced,beta,-0.1403777,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,induced,high gamma,-0.09934603,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,induced,low gamma,-0.15887609,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,induced,theta,0.12453579,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,total,alpha,0.37801293,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,total,beta,-0.12825873,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,total,high gamma,-0.0885483,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,total,low gamma,-0.14130476,0.0,0.0,13
+troy-opto-2021-07-19c,2021-07-19,blue 5 Hz,recorded,total,theta,0.13023752,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,induced,alpha,-0.27225167,0.0,0.06666666666666667,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,induced,beta,0.0045126854,0.0,0.0,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,induced,high gamma,2.281942,0.7333333333333333,0.0,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,induced,low gamma,1.6898108,0.7333333333333333,0.0,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,induced,theta,-0.60497916,0.0,0.2,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,total,alpha,-0.18946396,0.13333333333333333,0.06666666666666667,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,total,beta,0.10275052,0.0,0.0,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,total,high gamma,6.0073767,1.0,0.0,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,total,low gamma,9.359927,1.0,0.0,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,laser,total,theta,0.08234561,0.3333333333333333,0.06666666666666667,15
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,induced,alpha,-0.24769576,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,induced,beta,-0.3395563,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,induced,high gamma,-0.1218172,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,induced,low gamma,-0.1018766,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,induced,theta,-0.26394045,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,total,alpha,-0.2554441,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,total,beta,-0.29526228,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,total,high gamma,-0.10556225,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,total,low gamma,-0.108032495,0.0,0.0,13
+troy-opto-2021-07-19d,2021-07-19,blue 40 Hz,recorded,total,theta,-0.19088596,0.0,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,induced,alpha,0.014935343,0.0,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,induced,beta,-0.15101387,0.0,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,induced,high gamma,-0.098253384,0.0,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,induced,low gamma,-0.07185445,0.0,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,induced,theta,0.1965882,0.0,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,total,alpha,0.64240164,0.4,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,total,beta,0.22358638,0.26666666666666666,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,total,high gamma,-0.06327911,0.13333333333333333,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,total,low gamma,0.029579887,0.13333333333333333,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,laser,total,theta,1.0088044,0.4,0.0,15
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,induced,alpha,-0.40193897,0.0,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,induced,beta,-0.15436487,0.0,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,induced,high gamma,0.12549004,0.0,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,induced,low gamma,0.22721292,0.07692307692307693,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,induced,theta,-0.6885993,0.0,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,total,alpha,-0.26872507,0.0,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,total,beta,-0.08190289,0.07692307692307693,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,total,high gamma,0.1287491,0.07692307692307693,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,total,low gamma,0.22091098,0.15384615384615385,0.0,13
+troy-opto-2021-07-30a,2021-07-30,blue 5 Hz,recorded,total,theta,-0.4032667,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,induced,alpha,0.02593882,0.0,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,induced,beta,-0.14271615,0.0,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,induced,high gamma,-0.20152414,0.0,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,induced,low gamma,-0.14963219,0.0,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,induced,theta,0.17260365,0.0,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,total,alpha,0.9540167,0.5333333333333333,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,total,beta,0.2915023,0.13333333333333333,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,total,high gamma,-0.10666866,0.13333333333333333,0.06666666666666667,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,total,low gamma,-0.13309175,0.13333333333333333,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,laser,total,theta,1.3964361,0.5333333333333333,0.0,15
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,induced,alpha,-0.27606055,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,induced,beta,0.22068906,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,induced,high gamma,0.09902102,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,induced,low gamma,0.2527732,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,induced,theta,-0.23542733,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,total,alpha,-0.20194663,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,total,beta,0.25161052,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,total,high gamma,0.083413795,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,total,low gamma,0.30059648,0.0,0.0,13
+troy-opto-2021-07-30b,2021-07-30,blue 5 Hz,recorded,total,theta,-0.18011376,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,induced,alpha,0.014450847,0.0,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,induced,beta,-0.18890858,0.0,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,induced,high gamma,0.040214505,0.0,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,induced,low gamma,-0.09859551,0.0,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,induced,theta,0.15025064,0.0,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,total,alpha,0.99838364,0.4666666666666667,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,total,beta,0.14544287,0.2,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,total,high gamma,0.024250483,0.13333333333333333,0.06666666666666667,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,total,low gamma,0.10191162,0.13333333333333333,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,laser,total,theta,1.4398341,0.4666666666666667,0.0,15
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,induced,alpha,0.052538518,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,induced,beta,-0.14357013,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,induced,high gamma,-0.06983082,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,induced,low gamma,-0.033987608,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,induced,theta,0.22632352,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,total,alpha,0.1317566,0.07692307692307693,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,total,beta,-0.05495554,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,total,high gamma,-0.022824772,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,total,low gamma,-0.019403396,0.0,0.0,13
+troy-opto-2021-07-30c,2021-07-30,blue 5 Hz,recorded,total,theta,0.33896607,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,induced,alpha,-0.1585856,0.0,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,induced,beta,-0.23939909,0.0,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,induced,high gamma,-0.027937012,0.0,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,induced,low gamma,0.033200953,0.0,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,induced,theta,-0.26551005,0.0,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,total,alpha,0.49097407,0.4666666666666667,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,total,beta,0.28511512,0.26666666666666666,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,total,high gamma,0.10135329,0.13333333333333333,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,total,low gamma,0.2261402,0.2,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,laser,total,theta,0.8721239,0.4666666666666667,0.0,15
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,induced,alpha,-0.7665529,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,induced,beta,0.25398338,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,induced,high gamma,-0.07905993,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,induced,low gamma,0.05267918,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,induced,theta,-1.3334526,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,total,alpha,-0.73143893,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,total,beta,0.19621414,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,total,high gamma,-0.09301068,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,total,low gamma,0.04318397,0.0,0.0,13
+troy-opto-2021-07-30d,2021-07-30,blue 5 Hz,recorded,total,theta,-1.0749243,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,induced,alpha,-0.0978324,0.0,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,induced,beta,-0.09336031,0.0,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,induced,high gamma,0.037432924,0.0,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,induced,low gamma,-0.004835602,0.0,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,induced,theta,-0.07200815,0.0,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,total,alpha,1.698775,0.6,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,total,beta,0.57490563,0.4,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,total,high gamma,0.09298776,0.06666666666666667,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,total,low gamma,0.091717154,0.26666666666666666,0.06666666666666667,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,laser,total,theta,2.4986186,0.6,0.0,15
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,induced,alpha,-0.18132003,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,induced,beta,0.20419909,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,induced,high gamma,-0.027407648,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,induced,low gamma,-0.058751386,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,induced,theta,-0.08275554,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,total,alpha,0.058007546,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,total,beta,0.2243136,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,total,high gamma,-0.003285136,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,total,low gamma,-0.02927947,0.0,0.0,13
+troy-opto-2021-08-04a,2021-08-04,blue 5 Hz,recorded,total,theta,0.16036367,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,induced,alpha,0.07005099,0.0,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,induced,beta,-0.06301724,0.0,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,induced,high gamma,-0.06385909,0.0,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,induced,low gamma,-0.17960277,0.0,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,induced,theta,0.041814603,0.0,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,total,alpha,0.14397818,0.06666666666666667,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,total,beta,-0.03587689,0.0,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,total,high gamma,0.038824193,0.13333333333333333,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,total,low gamma,0.85283184,0.5333333333333333,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,laser,total,theta,0.2282426,0.06666666666666667,0.0,15
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,induced,alpha,0.6352973,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,induced,beta,0.12927327,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,induced,high gamma,-0.02961437,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,induced,low gamma,0.061962284,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,induced,theta,0.6424999,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,total,alpha,0.6080132,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,total,beta,0.15607007,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,total,high gamma,-0.03328143,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,total,low gamma,0.08917937,0.0,0.0,13
+troy-opto-2021-08-04b,2021-08-04,blue 40 Hz,recorded,total,theta,0.68868077,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,induced,alpha,0.23869388,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,induced,beta,0.09533897,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,induced,high gamma,-0.11013614,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,induced,low gamma,0.043457173,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,induced,theta,0.3201632,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,total,alpha,0.33665165,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,total,beta,0.09726316,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,total,high gamma,-0.09291336,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,total,low gamma,0.010202093,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,laser,total,theta,0.31521595,0.0,0.0,15
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,induced,alpha,-0.10511297,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,induced,beta,0.19930038,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,induced,high gamma,0.0965508,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,induced,low gamma,0.3068896,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,induced,theta,-0.24513522,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,total,alpha,-0.10465871,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,total,beta,0.21800153,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,total,high gamma,0.092161685,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,total,low gamma,0.27230904,0.0,0.0,13
+troy-opto-2021-08-04c,2021-08-04,blue 40 Hz,recorded,total,theta,-0.29696494,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,induced,alpha,0.2172841,0.06666666666666667,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,induced,beta,0.1163439,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,induced,high gamma,0.032148615,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,induced,low gamma,-0.083699405,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,induced,theta,0.31708032,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,total,alpha,0.19093138,0.13333333333333333,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,total,beta,0.12341327,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,total,high gamma,0.04484754,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,total,low gamma,-0.08871845,0.0,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,laser,total,theta,0.37440333,0.13333333333333333,0.0,15
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,induced,alpha,0.3774852,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,induced,beta,-0.028661348,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,induced,high gamma,0.032255504,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,induced,low gamma,-0.012708137,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,induced,theta,0.5282739,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,total,alpha,0.39011967,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,total,beta,0.0059202258,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,total,high gamma,0.038129386,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,total,low gamma,0.0032578213,0.0,0.0,13
+troy-opto-2021-08-04d,2021-08-04,blue 5 Hz,recorded,total,theta,0.5600699,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,induced,alpha,-0.37457094,0.0,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,induced,beta,-0.5490797,0.0,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,induced,high gamma,-0.03601183,0.0,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,induced,low gamma,-0.15805832,0.0,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,induced,theta,-0.18013912,0.0,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,total,alpha,3.8256197,0.9333333333333333,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,total,beta,1.7954713,0.6666666666666666,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,total,high gamma,0.27592868,0.3333333333333333,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,total,low gamma,0.4634714,0.4666666666666667,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,laser,total,theta,4.134472,1.0,0.0,15
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,induced,alpha,1.0705162,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,induced,beta,0.00574754,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,induced,high gamma,0.039446037,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,induced,low gamma,0.06966279,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,induced,theta,1.4186039,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,total,alpha,1.0695685,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,total,beta,-0.01864395,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,total,high gamma,0.025816847,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,total,low gamma,0.06232005,0.0,0.0,13
+troy-opto-2021-08-06a,2021-08-06,blue 5 Hz,recorded,total,theta,1.3644599,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,induced,alpha,-1.5827858,0.0,0.6,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,induced,beta,-1.0079663,0.0,0.6,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,induced,high gamma,-0.11962408,0.0,0.2,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,induced,low gamma,-0.13155565,0.0,0.26666666666666666,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,induced,theta,-2.1099143,0.0,0.26666666666666666,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,total,alpha,-1.5967429,0.0,0.8,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,total,beta,-0.99751925,0.0,0.6,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,total,high gamma,0.08340363,0.4,0.06666666666666667,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,total,low gamma,2.837188,0.9333333333333333,0.0,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,laser,total,theta,-1.9635129,0.06666666666666667,0.26666666666666666,15
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,induced,alpha,-0.7432347,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,induced,beta,-0.085897416,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,induced,high gamma,0.042384245,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,induced,low gamma,-0.049634673,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,induced,theta,-1.8276871,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,total,alpha,-0.7424846,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,total,beta,-0.01159841,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,total,high gamma,0.040177062,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,total,low gamma,-0.06336237,0.0,0.0,13
+troy-opto-2021-08-06b,2021-08-06,blue 40 Hz,recorded,total,theta,-1.8218457,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,induced,alpha,-2.1642544,0.0,0.7333333333333333,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,induced,beta,-1.6338108,0.0,0.6,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,induced,high gamma,-0.14288522,0.0,0.26666666666666666,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,induced,low gamma,-0.08611314,0.0,0.13333333333333333,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,induced,theta,-2.1011226,0.0,0.7333333333333333,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,total,alpha,-2.1021335,0.0,0.7333333333333333,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,total,beta,-1.4525371,0.0,0.6,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,total,high gamma,0.27896854,0.4,0.0,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,total,low gamma,2.026174,0.8666666666666667,0.0,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,laser,total,theta,-1.8650824,0.06666666666666667,0.5333333333333333,15
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,induced,alpha,-0.31775206,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,induced,beta,-0.13249096,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,induced,high gamma,-0.03910753,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,induced,low gamma,0.0850402,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,induced,theta,0.005671018,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,total,alpha,-0.46726775,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,total,beta,-0.14319557,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,total,high gamma,-0.042601194,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,total,low gamma,0.09148143,0.0,0.0,13
+troy-opto-2021-08-06c,2021-08-06,blue 40 Hz,recorded,total,theta,0.032101847,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,induced,alpha,0.099220395,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,induced,beta,0.34144196,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,induced,high gamma,0.083086714,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,induced,low gamma,0.07270536,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,induced,theta,-0.04775589,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,total,alpha,-0.20806822,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,total,beta,0.35590482,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,total,high gamma,0.051905245,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,total,low gamma,0.087424114,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,laser,total,theta,-0.3833592,0.0,0.0,15
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,induced,alpha,0.48336315,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,induced,beta,0.38600624,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,induced,high gamma,0.09165581,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,induced,low gamma,0.083432585,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,induced,theta,0.46731228,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,total,alpha,0.44340727,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,total,beta,0.424808,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,total,high gamma,0.07822584,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,total,low gamma,0.12925668,0.0,0.0,13
+troy-opto-2021-08-06d,2021-08-06,blue 5 Hz,recorded,total,theta,0.45424932,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,induced,alpha,3.1461656,0.13333333333333333,0.0,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,induced,beta,0.63345784,0.2,0.0,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,induced,high gamma,-0.059176467,0.3333333333333333,0.26666666666666666,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,induced,low gamma,-0.98984146,0.2,0.06666666666666667,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,induced,theta,3.401842,0.2,0.0,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,total,alpha,6.9524937,1.0,0.0,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,total,beta,4.7499614,0.8666666666666667,0.13333333333333333,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,total,high gamma,0.9447402,0.6666666666666666,0.13333333333333333,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,total,low gamma,-0.18966325,0.4,0.26666666666666666,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,laser,total,theta,6.644391,1.0,0.0,15
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,induced,alpha,0.65940094,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,induced,beta,-0.6720568,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,induced,high gamma,-0.9849369,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,induced,low gamma,-4.2839184,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,induced,theta,1.718355,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,total,alpha,0.73847675,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,total,beta,-0.5585083,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,total,high gamma,-0.97878283,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,total,low gamma,-4.2876434,0.0,0.0,13
+troy-opto-2021-08-11a,2021-08-11,blue 5 Hz,recorded,total,theta,1.6726797,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,induced,alpha,-1.1047015,0.0,0.4666666666666667,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,induced,beta,-0.88148,0.0,0.4,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,induced,high gamma,0.13242705,0.4666666666666667,0.0,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,induced,low gamma,-0.029653724,0.06666666666666667,0.0,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,induced,theta,-1.9933046,0.0,0.6,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,total,alpha,-0.9413768,0.0,0.4666666666666667,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,total,beta,-0.8258564,0.0,0.4,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,total,high gamma,1.0761962,0.6,0.0,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,total,low gamma,8.704245,1.0,0.0,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,laser,total,theta,-1.4993464,0.0,0.4666666666666667,15
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,induced,alpha,-0.21661705,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,induced,beta,-0.3585514,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,induced,high gamma,-0.06159421,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,induced,low gamma,-0.058927707,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,induced,theta,-0.6950539,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,total,alpha,-0.32138172,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,total,beta,-0.3431597,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,total,high gamma,-0.041040327,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,total,low gamma,0.0070342477,0.0,0.0,13
+troy-opto-2021-08-11b,2021-08-11,blue 40 Hz,recorded,total,theta,-0.61479664,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,induced,alpha,-0.7373115,0.0,0.13333333333333333,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,induced,beta,-0.3885813,0.0,0.0,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,induced,high gamma,-0.04584103,0.26666666666666666,0.0,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,induced,low gamma,1.263513,0.13333333333333333,0.0,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,induced,theta,-1.1899102,0.0,0.26666666666666666,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,total,alpha,-0.6885844,0.0,0.26666666666666666,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,total,beta,-0.37750715,0.0,0.0,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,total,high gamma,0.53196406,0.6666666666666666,0.0,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,total,low gamma,3.3111813,0.9333333333333333,0.0,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,laser,total,theta,-1.0003498,0.13333333333333333,0.26666666666666666,15
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,induced,alpha,0.155128,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,induced,beta,-0.0076480093,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,induced,high gamma,-0.10221131,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,induced,low gamma,-0.113741115,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,induced,theta,-0.8204367,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,total,alpha,0.0945341,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,total,beta,-0.011735974,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,total,high gamma,-0.118987106,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,total,low gamma,-0.076138474,0.0,0.0,13
+troy-opto-2021-08-11c,2021-08-11,blue 40 Hz,recorded,total,theta,-0.8366882,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,induced,alpha,-1.16558,0.0,0.3333333333333333,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,induced,beta,-0.5286271,0.0,0.2,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,induced,high gamma,0.44647232,0.5333333333333333,0.0,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,induced,low gamma,-0.24849936,0.0,0.0,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,induced,theta,-1.0418588,0.0,0.3333333333333333,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,total,alpha,4.7751613,0.8,0.0,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,total,beta,1.6211946,0.6,0.06666666666666667,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,total,high gamma,1.0575111,0.8,0.0,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,total,low gamma,0.7736286,0.6,0.06666666666666667,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,laser,total,theta,5.558919,0.8,0.0,15
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,induced,alpha,-0.49181208,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,induced,beta,0.0038128821,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,induced,high gamma,-0.091558486,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,induced,low gamma,-0.20528884,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,induced,theta,-0.98814076,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,total,alpha,-0.4900586,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,total,beta,-0.018512664,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,total,high gamma,-0.08836073,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,total,low gamma,-0.21979275,0.0,0.0,13
+troy-opto-2021-08-11d,2021-08-11,blue 5 Hz,recorded,total,theta,-1.0193715,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,induced,alpha,-1.2663386,0.0,0.5333333333333333,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,induced,beta,-0.85185647,0.0,0.6,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,induced,high gamma,-0.06893258,0.06666666666666667,0.0,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,induced,low gamma,0.06941262,0.13333333333333333,0.13333333333333333,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,induced,theta,-1.2253017,0.0,0.4666666666666667,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,total,alpha,-1.2582798,0.06666666666666667,0.4666666666666667,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,total,beta,-0.66401684,0.0,0.4,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,total,high gamma,0.6855801,0.6666666666666666,0.0,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,total,low gamma,9.371327,1.0,0.0,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,laser,total,theta,-0.87025195,0.3333333333333333,0.4,15
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,induced,alpha,0.5500991,0.07692307692307693,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,induced,beta,0.24509339,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,induced,high gamma,0.091391206,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,induced,low gamma,-0.038311202,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,induced,theta,0.89043796,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,total,alpha,0.58961445,0.07692307692307693,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,total,beta,0.2535634,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,total,high gamma,0.09338707,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,total,low gamma,-0.040552214,0.0,0.0,13
+troy-opto-2021-08-13a,2021-08-13,blue 40 Hz,recorded,total,theta,0.94023657,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,induced,alpha,-1.2096567,0.0,0.5333333333333333,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,induced,beta,-0.8623976,0.0,0.5333333333333333,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,induced,high gamma,0.16319779,0.3333333333333333,0.0,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,induced,low gamma,0.03616546,0.2,0.0,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,induced,theta,-1.6209257,0.0,0.6666666666666666,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,total,alpha,-0.89431816,0.0,0.4,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,total,beta,-0.7734827,0.0,0.4666666666666667,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,total,high gamma,0.31961536,0.4666666666666667,0.0,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,total,low gamma,5.484062,1.0,0.0,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,laser,total,theta,-0.90964144,0.06666666666666667,0.3333333333333333,15
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,induced,alpha,0.27795565,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,induced,beta,0.3166924,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,induced,high gamma,-0.0029501903,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,induced,low gamma,0.04247704,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,induced,theta,-0.43251935,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,total,alpha,0.24391644,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,total,beta,0.26458192,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,total,high gamma,-0.025373632,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,total,low gamma,0.06831704,0.0,0.0,13
+troy-opto-2021-08-13b,2021-08-13,blue 40 Hz,recorded,total,theta,-0.46617422,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,induced,alpha,-0.75539654,0.0,0.26666666666666666,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,induced,beta,-0.7448643,0.0,0.3333333333333333,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,induced,high gamma,0.19148722,0.2,0.0,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,induced,low gamma,-0.58729273,0.0,0.3333333333333333,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,induced,theta,-0.7113251,0.0,0.2,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,total,alpha,6.135425,1.0,0.0,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,total,beta,1.8745118,0.9333333333333333,0.0,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,total,high gamma,1.3616759,0.8,0.0,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,total,low gamma,2.1008735,0.9333333333333333,0.0,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,laser,total,theta,7.4905453,1.0,0.0,15
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,induced,alpha,0.18991557,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,induced,beta,-0.26224518,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,induced,high gamma,-0.12542176,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,induced,low gamma,0.12367845,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,induced,theta,0.1989468,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,total,alpha,0.239202,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,total,beta,-0.29846832,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,total,high gamma,-0.12759385,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,total,low gamma,0.113305524,0.0,0.0,13
+troy-opto-2021-08-13c,2021-08-13,blue 5 Hz,recorded,total,theta,0.26023316,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,induced,alpha,0.005041213,0.0,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,induced,beta,0.25140092,0.0,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,induced,high gamma,0.011509171,0.0,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,induced,low gamma,0.3299496,0.0,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,induced,theta,0.73715496,0.0,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,total,alpha,0.16041356,0.0,0.06666666666666667,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,total,beta,0.32170528,0.0,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,total,high gamma,0.115479894,0.06666666666666667,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,total,low gamma,0.8559567,0.4,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,laser,total,theta,1.7094285,0.2,0.0,15
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,induced,alpha,0.125741,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,induced,beta,0.1611679,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,induced,high gamma,0.097842276,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,induced,low gamma,0.14504933,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,induced,theta,0.5550525,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,total,alpha,0.16682377,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,total,beta,0.1448856,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,total,high gamma,0.08764179,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,total,low gamma,0.16998574,0.0,0.0,13
+troy-opto-2021-09-01a,2021-09-01,blue 40 Hz,recorded,total,theta,0.52574223,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,induced,alpha,0.019772701,0.0,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,induced,beta,-0.18153055,0.0,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,induced,high gamma,-0.049475215,0.0,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,induced,low gamma,0.034248933,0.0,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,induced,theta,0.23962581,0.0,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,total,alpha,1.0123788,0.4666666666666667,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,total,beta,0.14206557,0.26666666666666666,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,total,high gamma,-0.00024670028,0.06666666666666667,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,total,low gamma,0.10998034,0.13333333333333333,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,laser,total,theta,2.171733,0.5333333333333333,0.0,15
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,induced,alpha,0.45445496,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,induced,beta,-0.033636723,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,induced,high gamma,0.05523633,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,induced,low gamma,0.12907879,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,induced,theta,0.52292037,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,total,alpha,0.41335034,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,total,beta,-0.002229872,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,total,high gamma,0.05399041,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,total,low gamma,0.19229265,0.0,0.0,13
+troy-opto-2021-09-01b,2021-09-01,blue 5 Hz,recorded,total,theta,0.48343307,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,induced,alpha,0.5126825,0.0,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,induced,beta,0.31497285,0.0,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,induced,high gamma,0.15885457,0.0,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,induced,low gamma,0.124221854,0.0,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,induced,theta,0.7773719,0.0,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,total,alpha,6.1364436,0.9333333333333333,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,total,beta,1.4115329,0.7333333333333333,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,total,high gamma,0.3389929,0.4666666666666667,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,total,low gamma,0.49176747,0.5333333333333333,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,laser,total,theta,7.0575857,1.0,0.0,15
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,induced,alpha,-0.0577707,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,induced,beta,0.16247621,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,induced,high gamma,0.016710853,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,induced,low gamma,0.054582484,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,induced,theta,0.09490237,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,total,alpha,-0.144234,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,total,beta,0.22777154,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,total,high gamma,-0.0075917384,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,total,low gamma,0.059299298,0.0,0.0,13
+troy-opto-2021-09-01c,2021-09-01,blue 5 Hz,recorded,total,theta,0.16163231,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,induced,alpha,-0.4220313,0.0,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,induced,beta,-0.16579399,0.0,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,induced,high gamma,0.002475546,0.0,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,induced,low gamma,0.0036354568,0.0,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,induced,theta,0.32565814,0.0,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,total,alpha,-0.4354538,0.0,0.06666666666666667,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,total,beta,-0.20949009,0.0,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,total,high gamma,0.05115982,0.13333333333333333,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,total,low gamma,1.2653147,0.7333333333333333,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,laser,total,theta,0.46235824,0.06666666666666667,0.0,15
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,induced,alpha,-0.43286797,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,induced,beta,0.232703,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,induced,high gamma,-0.044392757,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,induced,low gamma,0.20433739,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,induced,theta,-0.04376359,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,total,alpha,-0.46470124,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,total,beta,0.13505813,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,total,high gamma,-0.029236993,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,total,low gamma,0.2306322,0.0,0.0,13
+troy-opto-2021-09-01d,2021-09-01,blue 40 Hz,recorded,total,theta,0.012404943,0.0,0.0,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,induced,alpha,-0.50608695,0.0,0.13333333333333333,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,induced,beta,-0.0068159443,0.06666666666666667,0.0,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,induced,high gamma,1.1737741,0.8,0.0,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,induced,low gamma,0.8888051,0.6666666666666666,0.0,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,induced,theta,-1.1456941,0.0,0.5333333333333333,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,total,alpha,-0.4924589,0.06666666666666667,0.06666666666666667,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,total,beta,0.0076999404,0.13333333333333333,0.0,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,total,high gamma,3.7396405,0.8666666666666667,0.0,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,total,low gamma,10.342784,1.0,0.0,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,laser,total,theta,-0.5372792,0.13333333333333333,0.13333333333333333,15
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,induced,alpha,-1.338691,0.0,0.8461538461538461,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,induced,beta,-0.5810021,0.0,0.15384615384615385,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,induced,high gamma,0.12866466,0.07692307692307693,0.0,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,induced,low gamma,0.13883755,0.0,0.0,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,induced,theta,-2.3208475,0.0,0.9230769230769231,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,total,alpha,-1.3971229,0.0,0.8461538461538461,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,total,beta,-0.5544962,0.0,0.23076923076923078,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,total,high gamma,0.12925719,0.07692307692307693,0.0,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,total,low gamma,0.16064307,0.0,0.0,13
+troy-opto-2021-09-03a,2021-09-03,blue 40 Hz,recorded,total,theta,-1.952504,0.0,0.7692307692307693,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,induced,alpha,-0.816574,0.06666666666666667,0.3333333333333333,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,induced,beta,-0.14112344,0.06666666666666667,0.06666666666666667,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,induced,high gamma,1.3263005,0.8,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,induced,low gamma,0.65737313,0.6,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,induced,theta,-0.9385619,0.06666666666666667,0.2,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,total,alpha,9.233957,0.9333333333333333,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,total,beta,7.2712035,0.9333333333333333,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,total,high gamma,4.004252,0.8666666666666667,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,total,low gamma,4.8681455,0.8666666666666667,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,laser,total,theta,10.1077385,0.9333333333333333,0.0,15
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,induced,alpha,-0.8897226,0.0,0.15384615384615385,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,induced,beta,0.62501144,0.3076923076923077,0.0,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,induced,high gamma,-0.010360524,0.0,0.0,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,induced,low gamma,0.21099977,0.07692307692307693,0.0,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,induced,theta,-1.1806136,0.0,0.23076923076923078,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,total,alpha,-0.7085216,0.0,0.07692307692307693,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,total,beta,0.6649506,0.3076923076923077,0.0,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,total,high gamma,-0.016918069,0.0,0.0,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,total,low gamma,0.21717428,0.07692307692307693,0.0,13
+troy-opto-2021-09-03b,2021-09-03,blue 5 Hz,recorded,total,theta,-1.1019291,0.0,0.07692307692307693,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,induced,alpha,1.2354459,0.26666666666666666,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,induced,beta,0.42010838,0.26666666666666666,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,induced,high gamma,2.235854,0.7333333333333333,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,induced,low gamma,0.9262166,0.4666666666666667,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,induced,theta,1.1250788,0.2,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,total,alpha,11.225821,1.0,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,total,beta,9.829221,0.9333333333333333,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,total,high gamma,4.841933,0.8666666666666667,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,total,low gamma,8.961876,1.0,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,laser,total,theta,12.586899,1.0,0.0,15
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,induced,alpha,0.16967161,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,induced,beta,-0.25972086,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,induced,high gamma,-0.023627376,0.0,0.07692307692307693,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,induced,low gamma,0.1768864,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,induced,theta,-0.25877696,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,total,alpha,0.11754081,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,total,beta,-0.24742447,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,total,high gamma,-0.012107161,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,total,low gamma,0.1994794,0.0,0.0,13
+troy-opto-2021-09-03c,2021-09-03,blue 5 Hz,recorded,total,theta,-0.28488758,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,induced,alpha,-0.40491137,0.0,0.06666666666666667,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,induced,beta,-0.07020648,0.06666666666666667,0.0,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,induced,high gamma,1.4468088,0.7333333333333333,0.13333333333333333,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,induced,low gamma,1.6373744,0.6,0.0,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,induced,theta,-0.8968335,0.0,0.06666666666666667,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,total,alpha,-0.1899899,0.0,0.06666666666666667,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,total,beta,0.11511135,0.26666666666666666,0.0,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,total,high gamma,5.4146805,0.8666666666666667,0.0,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,total,low gamma,11.064491,1.0,0.0,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,laser,total,theta,0.75072646,0.4666666666666667,0.0,15
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,induced,alpha,-0.6288496,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,induced,beta,-0.007961014,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,induced,high gamma,0.10889797,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,induced,low gamma,0.09347625,0.07692307692307693,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,induced,theta,-0.5491052,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,total,alpha,-0.62646216,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,total,beta,0.005970893,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,total,high gamma,0.127784,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,total,low gamma,0.0953415,0.0,0.0,13
+troy-opto-2021-09-03d,2021-09-03,blue 40 Hz,recorded,total,theta,-0.57342297,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,induced,alpha,0.5097734,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,induced,beta,-0.27611518,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,induced,high gamma,0.003136247,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,induced,low gamma,0.00064088934,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,induced,theta,0.26496917,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,total,alpha,0.533799,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,total,beta,-0.22740743,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,total,high gamma,-0.0035151837,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,total,low gamma,0.25859156,0.3333333333333333,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,laser,total,theta,0.283252,0.0,0.0,15
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,induced,alpha,0.16799541,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,induced,beta,-0.18440524,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,induced,high gamma,0.061777517,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,induced,low gamma,-0.09203624,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,induced,theta,0.054985326,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,total,alpha,0.102781355,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,total,beta,-0.189958,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,total,high gamma,0.055375874,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,total,low gamma,-0.056345977,0.0,0.0,13
+troy-opto-2021-09-08a,2021-09-08,blue 5 Hz,recorded,total,theta,0.060770884,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,induced,alpha,-0.7749944,0.0,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,induced,beta,-0.4366421,0.0,0.06666666666666667,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,induced,high gamma,-0.04136333,0.0,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,induced,low gamma,-0.16398981,0.0,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,induced,theta,-1.2973518,0.0,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,total,alpha,-0.7375204,0.0,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,total,beta,-0.46364725,0.0,0.06666666666666667,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,total,high gamma,0.034230955,0.13333333333333333,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,total,low gamma,0.51273125,0.4666666666666667,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,laser,total,theta,-1.4019794,0.0,0.0,15
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,induced,alpha,-0.6737923,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,induced,beta,-0.15852436,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,induced,high gamma,-0.107740596,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,induced,low gamma,-0.1738242,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,induced,theta,-1.6177278,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,total,alpha,-0.6872208,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,total,beta,-0.15823013,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,total,high gamma,-0.1048629,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,total,low gamma,-0.20650077,0.0,0.0,13
+troy-opto-2021-09-08b,2021-09-08,blue 40 Hz,recorded,total,theta,-1.6496153,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,induced,alpha,-0.24742585,0.0,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,induced,beta,0.21799168,0.0,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,induced,high gamma,0.13446587,0.0,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,induced,low gamma,0.124892965,0.0,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,induced,theta,0.7056595,0.0,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,total,alpha,1.3976052,0.5333333333333333,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,total,beta,0.347918,0.4666666666666667,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,total,high gamma,0.21431604,0.2,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,total,low gamma,0.29777813,0.2,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,laser,total,theta,1.2793885,0.4666666666666667,0.0,15
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,induced,alpha,-0.20761935,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,induced,beta,-0.13602668,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,induced,high gamma,-0.07176234,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,induced,low gamma,-0.020989541,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,induced,theta,0.18123396,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,total,alpha,-0.059159413,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,total,beta,-0.10001536,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,total,high gamma,-0.053700782,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,total,low gamma,-0.02677911,0.0,0.0,13
+troy-opto-2021-09-08c,2021-09-08,blue 40 Hz,recorded,total,theta,0.2554105,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,induced,alpha,-0.7528117,0.0,0.26666666666666666,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,induced,beta,-0.83111334,0.0,0.3333333333333333,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,induced,high gamma,0.39432853,0.3333333333333333,0.06666666666666667,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,induced,low gamma,-0.2584091,0.0,0.0,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,induced,theta,-0.5570198,0.0,0.06666666666666667,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,total,alpha,3.0639958,0.8666666666666667,0.0,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,total,beta,0.5841378,0.4666666666666667,0.0,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,total,high gamma,0.6153883,0.8,0.06666666666666667,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,total,low gamma,0.6135057,0.6,0.0,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,laser,total,theta,3.435283,0.8666666666666667,0.0,15
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,induced,alpha,-0.08557348,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,induced,beta,-0.009948751,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,induced,high gamma,0.009152429,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,induced,low gamma,0.054987885,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,induced,theta,-0.087375976,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,total,alpha,0.018456768,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,total,beta,0.028893884,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,total,high gamma,-0.0046184408,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,total,low gamma,0.08058302,0.0,0.0,13
+troy-opto-2021-09-09a,2021-09-09,blue 5 Hz,recorded,total,theta,-0.035388052,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,induced,alpha,-0.9391204,0.0,0.06666666666666667,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,induced,beta,-0.88287836,0.0,0.13333333333333333,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,induced,high gamma,0.16290757,0.13333333333333333,0.06666666666666667,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,induced,low gamma,0.08086405,0.0,0.0,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,induced,theta,-1.0098864,0.0,0.06666666666666667,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,total,alpha,-0.9653292,0.0,0.13333333333333333,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,total,beta,-0.8965362,0.0,0.2,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,total,high gamma,0.6413044,0.6,0.0,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,total,low gamma,2.6410465,0.9333333333333333,0.0,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,laser,total,theta,-0.67987347,0.0,0.0,15
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,induced,alpha,-0.9283811,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,induced,beta,-0.20232794,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,induced,high gamma,-0.061442982,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,induced,low gamma,0.080346696,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,induced,theta,-1.95059,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,total,alpha,-0.86645967,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,total,beta,-0.1343467,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,total,high gamma,-0.06597246,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,total,low gamma,0.1391098,0.0,0.0,13
+troy-opto-2021-09-09b,2021-09-09,blue 40 Hz,recorded,total,theta,-1.9963703,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,induced,alpha,-0.8624213,0.0,0.3333333333333333,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,induced,beta,-0.5095567,0.0,0.13333333333333333,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,induced,high gamma,0.36528647,0.5333333333333333,0.0,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,induced,low gamma,-0.16920054,0.0,0.06666666666666667,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,induced,theta,-1.9164847,0.0,0.4,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,total,alpha,-0.85063994,0.0,0.3333333333333333,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,total,beta,-0.44871095,0.0,0.13333333333333333,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,total,high gamma,1.0179855,0.7333333333333333,0.0,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,total,low gamma,4.645173,1.0,0.0,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,laser,total,theta,-1.2877936,0.0,0.26666666666666666,15
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,induced,alpha,-0.18157887,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,induced,beta,-0.06683355,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,induced,high gamma,-0.09302153,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,induced,low gamma,-0.202297,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,induced,theta,-0.14832619,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,total,alpha,-0.19871236,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,total,beta,-0.108735815,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,total,high gamma,-0.059692666,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,total,low gamma,-0.21938217,0.0,0.0,13
+troy-opto-2021-09-09c,2021-09-09,blue 40 Hz,recorded,total,theta,-0.20032525,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,induced,alpha,-0.01096982,0.0,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,induced,beta,0.20826922,0.0,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,induced,high gamma,0.65071845,0.5333333333333333,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,induced,low gamma,0.3194682,0.0,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,induced,theta,0.15671831,0.0,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,total,alpha,4.730137,1.0,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,total,beta,1.9435905,0.7333333333333333,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,total,high gamma,1.0225252,0.8,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,total,low gamma,1.0114906,0.7333333333333333,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,laser,total,theta,5.5892987,1.0,0.0,15
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,induced,alpha,0.9960599,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,induced,beta,0.46950424,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,induced,high gamma,0.09271056,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,induced,low gamma,0.031221949,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,induced,theta,1.0379361,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,total,alpha,1.0094417,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,total,beta,0.46641028,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,total,high gamma,0.0783372,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,total,low gamma,0.055645756,0.0,0.0,13
+troy-opto-2021-09-09d,2021-09-09,blue 5 Hz,recorded,total,theta,1.0152454,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,induced,alpha,-0.36041632,0.0,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,induced,beta,-0.2789665,0.06666666666666667,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,induced,high gamma,-0.4221908,0.0,0.13333333333333333,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,induced,low gamma,-0.20371942,0.0,0.06666666666666667,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,induced,theta,-0.459872,0.0,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,total,alpha,0.58318007,0.26666666666666666,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,total,beta,0.44887793,0.26666666666666666,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,total,high gamma,-0.289083,0.0,0.13333333333333333,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,total,low gamma,0.015030792,0.06666666666666667,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,laser,total,theta,0.65401703,0.26666666666666666,0.0,15
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,induced,alpha,-0.12377119,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,induced,beta,0.5616979,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,induced,high gamma,0.008427537,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,induced,low gamma,0.1391013,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,induced,theta,-0.08539289,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,total,alpha,0.09352337,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,total,beta,0.49303997,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,total,high gamma,-0.009410419,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,total,low gamma,0.16906914,0.0,0.0,13
+troy-opto-2021-09-09e,2021-09-09,red 5 Hz,recorded,total,theta,0.043800067,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,induced,alpha,-0.21081515,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,induced,beta,-0.089405954,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,induced,high gamma,0.030519754,0.13333333333333333,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,induced,low gamma,0.16465002,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,induced,theta,0.021922283,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,total,alpha,-0.13705379,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,total,beta,-0.10097383,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,total,high gamma,0.03928238,0.13333333333333333,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,total,low gamma,0.24723017,0.26666666666666666,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,laser,total,theta,-0.017170668,0.0,0.0,15
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,induced,alpha,-0.4996063,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,induced,beta,-0.12908211,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,induced,high gamma,-0.044179626,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,induced,low gamma,0.06545753,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,induced,theta,-1.2379109,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,total,alpha,-0.49543852,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,total,beta,-0.12523553,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,total,high gamma,-0.02589624,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,total,low gamma,0.07723166,0.0,0.0,13
+troy-opto-2021-09-24a,2021-09-24,blue 40 Hz,recorded,total,theta,-1.0097156,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,induced,alpha,0.20365867,0.0,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,induced,beta,0.13159487,0.0,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,induced,high gamma,0.34022763,0.3333333333333333,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,induced,low gamma,0.14472234,0.0,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,induced,theta,0.15325978,0.0,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,total,alpha,0.4545557,0.26666666666666666,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,total,beta,0.51532483,0.2,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,total,high gamma,0.3580135,0.3333333333333333,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,total,low gamma,0.16734736,0.13333333333333333,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,laser,total,theta,0.6873313,0.26666666666666666,0.0,15
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,induced,alpha,0.52088565,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,induced,beta,-0.09038403,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,induced,high gamma,-0.023805926,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,induced,low gamma,0.026498707,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,induced,theta,0.61923766,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,total,alpha,0.6249102,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,total,beta,-0.060174275,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,total,high gamma,0.0021293755,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,total,low gamma,0.045241047,0.0,0.0,13
+troy-opto-2021-09-24b,2021-09-24,blue 5 Hz,recorded,total,theta,0.5453724,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,induced,alpha,-0.37990284,0.0,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,induced,beta,-0.15311752,0.0,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,induced,high gamma,0.49664837,0.5333333333333333,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,induced,low gamma,0.25426903,0.26666666666666666,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,induced,theta,-0.23900715,0.0,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,total,alpha,2.7393737,0.8,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,total,beta,0.766515,0.4666666666666667,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,total,high gamma,0.54112375,0.6,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,total,low gamma,0.68823195,0.5333333333333333,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,laser,total,theta,3.6617107,0.9333333333333333,0.0,15
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,induced,alpha,0.37438482,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,induced,beta,-0.084389806,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,induced,high gamma,-0.030098127,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,induced,low gamma,-0.097468905,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,induced,theta,0.51990056,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,total,alpha,0.46557042,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,total,beta,-0.084294,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,total,high gamma,-0.032005012,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,total,low gamma,-0.11489187,0.0,0.0,13
+troy-opto-2021-09-24c,2021-09-24,blue 5 Hz,recorded,total,theta,0.704318,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,induced,alpha,-0.70470405,0.0,0.26666666666666666,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,induced,beta,-0.072441906,0.0,0.0,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,induced,high gamma,0.3663144,0.4666666666666667,0.0,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,induced,low gamma,-0.034691297,0.0,0.0,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,induced,theta,-1.4668857,0.0,0.5333333333333333,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,total,alpha,-0.7349783,0.0,0.2,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,total,beta,-0.06400988,0.0,0.0,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,total,high gamma,0.5286379,0.5333333333333333,0.0,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,total,low gamma,1.7025238,0.6666666666666666,0.0,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,laser,total,theta,-1.3055915,0.0,0.5333333333333333,15
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,induced,alpha,0.038266916,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,induced,beta,0.1856496,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,induced,high gamma,0.1542547,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,induced,low gamma,0.006645019,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,induced,theta,-1.4134687,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,total,alpha,0.025052523,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,total,beta,0.18168978,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,total,high gamma,0.11518295,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,total,low gamma,0.037578695,0.0,0.0,13
+troy-opto-2021-09-24d,2021-09-24,blue 40 Hz,recorded,total,theta,-1.2405651,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,induced,alpha,2.3840177,0.9333333333333333,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,induced,beta,1.2738223,0.6666666666666666,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,induced,high gamma,0.38617817,0.4666666666666667,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,induced,low gamma,0.35586184,0.4666666666666667,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,induced,theta,2.7003858,0.9333333333333333,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,total,alpha,2.4105837,0.9333333333333333,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,total,beta,1.2526523,0.6666666666666666,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,total,high gamma,0.4261247,0.4666666666666667,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,total,low gamma,0.4006885,0.4666666666666667,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,laser,total,theta,2.667037,0.9333333333333333,0.0,15
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,induced,alpha,0.08165011,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,induced,beta,-0.10179365,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,induced,high gamma,-0.0491058,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,induced,low gamma,-0.1277114,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,induced,theta,-0.037676908,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,total,alpha,0.017981945,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,total,beta,-0.07146865,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,total,high gamma,-0.0548478,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,total,low gamma,-0.06607864,0.0,0.0,13
+troy-opto-2021-09-29a,2021-09-29,blue 5 Hz,recorded,total,theta,-0.06257734,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,induced,alpha,-0.14300936,0.3333333333333333,0.2,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,induced,beta,0.06949364,0.3333333333333333,0.06666666666666667,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,induced,high gamma,0.9586155,0.8,0.0,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,induced,low gamma,6.211028,1.0,0.0,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,induced,theta,-0.438735,0.4,0.4,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,total,alpha,0.27078825,0.4,0.06666666666666667,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,total,beta,0.31708944,0.3333333333333333,0.0,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,total,high gamma,1.6712406,0.8666666666666667,0.0,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,total,low gamma,6.3730006,1.0,0.0,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,laser,total,theta,0.34688377,0.4,0.4,15
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,induced,alpha,-0.51863176,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,induced,beta,-0.072019204,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,induced,high gamma,-0.07714439,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,induced,low gamma,0.0012692624,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,induced,theta,-0.4350758,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,total,alpha,-0.44053614,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,total,beta,-0.06702913,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,total,high gamma,-0.061845485,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,total,low gamma,0.057336748,0.0,0.0,13
+troy-opto-2021-09-29b,2021-09-29,blue 40 Hz,recorded,total,theta,-0.39063698,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,induced,alpha,0.3932396,0.0,0.06666666666666667,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,induced,beta,-0.0579441,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,induced,high gamma,-0.12487373,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,induced,low gamma,-0.009159825,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,induced,theta,0.032204114,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,total,alpha,0.4097361,0.0,0.06666666666666667,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,total,beta,-0.01499156,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,total,high gamma,-0.124542326,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,total,low gamma,-0.008259,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,laser,total,theta,0.0024279428,0.0,0.0,15
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,induced,alpha,0.067774236,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,induced,beta,-0.102807395,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,induced,high gamma,-0.03349481,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,induced,low gamma,-0.07080818,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,induced,theta,-0.40383172,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,total,alpha,0.02811673,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,total,beta,-0.120041065,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,total,high gamma,0.0010808636,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,total,low gamma,-0.063399926,0.0,0.0,13
+troy-opto-2021-09-29c,2021-09-29,red 40 Hz,recorded,total,theta,-0.3795833,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,induced,alpha,-0.99871635,0.0,0.5333333333333333,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,induced,beta,-0.27358633,0.0,0.4,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,induced,high gamma,0.027023535,0.0,0.06666666666666667,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,induced,low gamma,-0.10655246,0.0,0.0,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,induced,theta,-2.2559516,0.0,0.7333333333333333,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,total,alpha,-0.9066813,0.0,0.5333333333333333,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,total,beta,-0.24939659,0.0,0.4,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,total,high gamma,0.21602961,0.4666666666666667,0.0,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,total,low gamma,1.8414521,0.8666666666666667,0.0,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,laser,total,theta,-1.543976,0.0,0.6,15
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,induced,alpha,0.10662079,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,induced,beta,0.12958181,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,induced,high gamma,-0.033310384,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,induced,low gamma,-0.05362556,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,induced,theta,0.05039227,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,total,alpha,0.11074349,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,total,beta,0.09037112,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,total,high gamma,-0.03823834,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,total,low gamma,-0.057484247,0.0,0.0,13
+troy-opto-2021-10-18b,2021-10-18,blue 40 Hz,recorded,total,theta,0.0042013307,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,induced,alpha,-0.6946793,0.0,0.26666666666666666,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,induced,beta,-0.24125373,0.0,0.06666666666666667,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,induced,high gamma,0.12218676,0.13333333333333333,0.0,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,induced,low gamma,0.14402124,0.0,0.0,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,induced,theta,-1.3467436,0.0,0.7333333333333333,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,total,alpha,-0.6264807,0.0,0.26666666666666666,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,total,beta,-0.23124081,0.0,0.06666666666666667,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,total,high gamma,0.14611071,0.26666666666666666,0.0,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,total,low gamma,1.9254841,0.9333333333333333,0.0,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,laser,total,theta,-1.1588545,0.0,0.6,15
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,induced,alpha,0.012206702,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,induced,beta,0.031710234,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,induced,high gamma,-0.025494188,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,induced,low gamma,0.094077654,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,induced,theta,0.21886212,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,total,alpha,0.009763558,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,total,beta,0.026404023,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,total,high gamma,-0.034094058,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,total,low gamma,0.076774925,0.0,0.0,13
+troy-opto-2021-10-18c,2021-10-18,blue 40 Hz,recorded,total,theta,0.24290071,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,induced,alpha,-1.0232579,0.0,0.26666666666666666,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,induced,beta,-0.48336428,0.0,0.26666666666666666,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,induced,high gamma,0.03063234,0.26666666666666666,0.06666666666666667,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,induced,low gamma,-0.19863486,0.0,0.13333333333333333,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,induced,theta,-0.8090829,0.0,0.13333333333333333,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,total,alpha,4.0106325,0.9333333333333333,0.0,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,total,beta,1.647852,0.7333333333333333,0.0,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,total,high gamma,0.06885416,0.26666666666666666,0.06666666666666667,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,total,low gamma,0.21930417,0.3333333333333333,0.0,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,laser,total,theta,4.461562,0.9333333333333333,0.0,15
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,induced,alpha,-0.1846348,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,induced,beta,0.09456246,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,induced,high gamma,0.022637201,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,induced,low gamma,-0.046394102,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,induced,theta,-0.07523366,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,total,alpha,-0.17161465,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,total,beta,0.08036195,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,total,high gamma,0.012589238,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,total,low gamma,-0.05381793,0.0,0.0,13
+troy-opto-2021-10-18d,2021-10-18,blue 5 Hz,recorded,total,theta,-0.06869852,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,induced,alpha,0.21400063,0.0,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,induced,beta,0.016373552,0.0,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,induced,high gamma,0.016422033,0.0,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,induced,low gamma,0.0014281529,0.0,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,induced,theta,0.36312038,0.06666666666666667,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,total,alpha,7.8903475,0.8,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,total,beta,1.4601579,0.6666666666666666,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,total,high gamma,0.10272069,0.26666666666666666,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,total,low gamma,0.21527144,0.4666666666666667,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,laser,total,theta,9.865066,0.8,0.0,15
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,induced,alpha,0.25695375,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,induced,beta,-0.07452969,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,induced,high gamma,0.014774367,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,induced,low gamma,0.02690983,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,induced,theta,0.34070915,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,total,alpha,0.24029501,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,total,beta,-0.09660914,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,total,high gamma,0.014780559,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,total,low gamma,-0.0056136334,0.0,0.0,13
+troy-opto-2021-10-22a,2021-10-22,blue 5 Hz,recorded,total,theta,0.37022027,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,induced,alpha,-0.24996471,0.0,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,induced,beta,-0.03770563,0.0,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,induced,high gamma,0.019552633,0.0,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,induced,low gamma,0.048765633,0.0,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,induced,theta,-0.1277058,0.0,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,total,alpha,0.017371971,0.26666666666666666,0.06666666666666667,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,total,beta,0.064152814,0.2,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,total,high gamma,0.157663,0.26666666666666666,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,total,low gamma,3.0961607,0.6666666666666666,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,laser,total,theta,0.33984566,0.4666666666666667,0.0,15
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,induced,alpha,0.11886232,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,induced,beta,0.093816735,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,induced,high gamma,-0.055593148,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,induced,low gamma,0.074728146,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,induced,theta,-0.08840221,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,total,alpha,0.10928269,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,total,beta,0.09321833,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,total,high gamma,-0.041041635,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,total,low gamma,0.0818132,0.0,0.0,13
+troy-opto-2021-10-22b,2021-10-22,blue 40 Hz,recorded,total,theta,-0.0022278002,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,induced,alpha,0.03443487,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,induced,beta,0.022633595,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,induced,high gamma,-0.02044984,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,induced,low gamma,0.1795826,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,induced,theta,0.09983821,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,total,alpha,0.040653054,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,total,beta,0.053974047,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,total,high gamma,-0.0034895358,0.13333333333333333,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,total,low gamma,0.9922689,0.6666666666666666,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,laser,total,theta,0.09611533,0.0,0.0,15
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,induced,alpha,-0.3090682,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,induced,beta,0.0463522,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,induced,high gamma,0.05014356,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,induced,low gamma,0.00019362272,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,induced,theta,-0.33356783,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,total,alpha,-0.30091542,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,total,beta,0.031918377,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,total,high gamma,0.035603736,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,total,low gamma,0.019473778,0.0,0.0,13
+troy-opto-2021-10-22c,2021-10-22,blue 5 Hz,recorded,total,theta,-0.33736044,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,induced,alpha,0.26916572,0.0,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,induced,beta,0.13754115,0.0,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,induced,high gamma,-0.020051934,0.0,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,induced,low gamma,0.036498148,0.0,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,induced,theta,0.17047909,0.0,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,total,alpha,1.5428544,0.6666666666666666,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,total,beta,0.53734124,0.4666666666666667,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,total,high gamma,-0.017598981,0.06666666666666667,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,total,low gamma,0.1647582,0.2,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,laser,total,theta,2.1900125,0.8,0.0,15
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,induced,alpha,0.06364623,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,induced,beta,0.011157522,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,induced,high gamma,0.004725242,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,induced,low gamma,0.07472662,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,induced,theta,0.14677295,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,total,alpha,0.07166459,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,total,beta,0.0601965,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,total,high gamma,0.018577399,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,total,low gamma,0.086398035,0.0,0.0,13
+troy-opto-2021-10-22d,2021-10-22,blue 40 Hz,recorded,total,theta,0.16088903,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,induced,alpha,0.06735422,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,induced,beta,0.11145049,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,induced,high gamma,-0.023222674,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,induced,low gamma,0.016696412,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,induced,theta,-0.11365475,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,total,alpha,0.078583285,0.0,0.06666666666666667,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,total,beta,0.11262858,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,total,high gamma,-0.0050317813,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,total,low gamma,0.038809825,0.0,0.0,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,laser,total,theta,-0.10807309,0.0,0.06666666666666667,15
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,induced,alpha,0.23559771,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,induced,beta,0.22156091,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,induced,high gamma,-0.110764116,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,induced,low gamma,0.09383194,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,induced,theta,0.38034764,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,total,alpha,0.16949335,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,total,beta,0.2463571,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,total,high gamma,-0.08896944,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,total,low gamma,0.12008776,0.0,0.0,13
+troy-opto-2021-10-22e,2021-10-22,red 5 Hz,recorded,total,theta,0.33045387,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,induced,alpha,-0.10742057,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,induced,beta,0.044310506,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,induced,high gamma,0.05470058,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,induced,low gamma,-0.06911273,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,induced,theta,0.041207455,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,total,alpha,-0.08472397,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,total,beta,0.08895874,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,total,high gamma,0.041707437,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,total,low gamma,-0.08738205,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,laser,total,theta,0.05535083,0.0,0.0,15
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,induced,alpha,0.05050741,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,induced,beta,0.029150506,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,induced,high gamma,-0.059303477,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,induced,low gamma,0.040726397,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,induced,theta,0.09282966,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,total,alpha,0.05593147,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,total,beta,0.06504443,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,total,high gamma,-0.046848074,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,total,low gamma,0.055171914,0.0,0.0,13
+troy-opto-2021-10-22f,2021-10-22,red 40 Hz,recorded,total,theta,0.032408126,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,induced,alpha,0.16150612,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,induced,beta,0.23097979,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,induced,high gamma,-0.116813764,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,induced,low gamma,-0.13006544,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,induced,theta,-0.010947762,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,total,alpha,0.19897252,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,total,beta,0.27233288,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,total,high gamma,-0.108625926,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,total,low gamma,-0.115247525,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,laser,total,theta,0.16997032,0.0,0.0,15
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,induced,alpha,-0.3186604,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,induced,beta,0.10815065,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,induced,high gamma,-0.17329213,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,induced,low gamma,0.029713066,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,induced,theta,0.052253608,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,total,alpha,-0.32070553,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,total,beta,0.09890412,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,total,high gamma,-0.1650682,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,total,low gamma,0.036150575,0.0,0.0,13
+troy-opto-2021-10-22g,2021-10-22,blue 40 Hz,recorded,total,theta,0.19809909,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,induced,alpha,-0.3059632,0.0,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,induced,beta,0.30871892,0.0,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,induced,high gamma,-0.038289003,0.0,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,induced,low gamma,-0.12062709,0.0,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,induced,theta,-0.30812967,0.0,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,total,alpha,0.2718923,0.2,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,total,beta,0.33593103,0.13333333333333333,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,total,high gamma,-0.05230438,0.06666666666666667,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,total,low gamma,-0.14813523,0.0,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,laser,total,theta,0.117951974,0.2,0.0,15
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,induced,alpha,-0.14884426,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,induced,beta,-0.09361211,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,induced,high gamma,-0.09900914,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,induced,low gamma,-0.09027408,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,induced,theta,-0.1279308,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,total,alpha,-0.08873958,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,total,beta,-0.12965257,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,total,high gamma,-0.09760499,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,total,low gamma,-0.08786357,0.0,0.0,13
+troy-opto-2021-10-22h,2021-10-22,blue 5 Hz,recorded,total,theta,-0.07796791,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,induced,alpha,0.16675054,0.0,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,induced,beta,-0.09564739,0.0,0.06666666666666667,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,induced,high gamma,0.09227116,0.13333333333333333,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,induced,low gamma,-0.22316949,0.0,0.06666666666666667,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,induced,theta,0.39923418,0.0,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,total,alpha,8.735953,1.0,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,total,beta,2.5366573,0.9333333333333333,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,total,high gamma,0.27259153,0.6,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,total,low gamma,1.0952712,0.7333333333333333,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,laser,total,theta,10.397988,1.0,0.0,15
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,induced,alpha,0.09054808,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,induced,beta,0.019949984,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,induced,high gamma,0.09122087,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,induced,low gamma,0.13998567,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,induced,theta,0.3721149,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,total,alpha,0.14566468,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,total,beta,0.050799605,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,total,high gamma,0.085725516,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,total,low gamma,0.13840629,0.0,0.0,13
+troy-opto-2021-10-25a,2021-10-25,blue 5 Hz,recorded,total,theta,0.37925896,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,induced,alpha,-0.89200115,0.0,0.2,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,induced,beta,-0.23963487,0.0,0.13333333333333333,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,induced,high gamma,-0.0393468,0.0,0.13333333333333333,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,induced,low gamma,0.059629194,0.06666666666666667,0.0,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,induced,theta,-0.4908773,0.0,0.0,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,total,alpha,-0.890835,0.0,0.4666666666666667,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,total,beta,-0.24884063,0.0,0.13333333333333333,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,total,high gamma,0.07343334,0.26666666666666666,0.13333333333333333,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,total,low gamma,3.33921,1.0,0.0,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,laser,total,theta,-0.41411185,0.06666666666666667,0.0,15
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,induced,alpha,0.14189419,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,induced,beta,-0.09132057,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,induced,high gamma,0.06847349,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,induced,low gamma,0.13715792,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,induced,theta,0.29269403,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,total,alpha,0.15016012,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,total,beta,-0.08045679,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,total,high gamma,0.06550037,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,total,low gamma,0.14278752,0.0,0.0,13
+troy-opto-2021-10-25b,2021-10-25,blue 40 Hz,recorded,total,theta,0.26961192,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,induced,alpha,-0.5664268,0.0,0.06666666666666667,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,induced,beta,0.19702065,0.0,0.0,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,induced,high gamma,0.047768265,0.0,0.0,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,induced,low gamma,0.08062672,0.0,0.0,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,induced,theta,-0.3961611,0.0,0.0,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,total,alpha,-0.38562462,0.2,0.06666666666666667,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,total,beta,0.33470318,0.13333333333333333,0.06666666666666667,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,total,high gamma,0.28033262,0.5333333333333333,0.0,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,total,low gamma,3.8342156,0.8666666666666667,0.0,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,laser,total,theta,0.63453555,0.4666666666666667,0.06666666666666667,15
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,induced,alpha,-0.113239184,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,induced,beta,-0.043194644,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,induced,high gamma,-0.019030025,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,induced,low gamma,-0.07580076,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,induced,theta,-0.031092398,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,total,alpha,-0.09209521,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,total,beta,-0.05734785,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,total,high gamma,-0.0021216145,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,total,low gamma,-0.086193144,0.0,0.0,13
+troy-opto-2021-10-25c,2021-10-25,blue 40 Hz,recorded,total,theta,-0.040782936,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,induced,alpha,0.05844124,0.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,induced,beta,-0.2112138,0.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,induced,high gamma,0.14890113,0.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,induced,low gamma,0.005105852,0.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,induced,theta,-0.00209727,0.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,total,alpha,10.038532,1.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,total,beta,3.6009119,0.8,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,total,high gamma,0.24521327,0.5333333333333333,0.06666666666666667,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,total,low gamma,0.51619095,0.6,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,laser,total,theta,11.655653,1.0,0.0,15
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,induced,alpha,0.11707771,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,induced,beta,0.18399942,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,induced,high gamma,0.07168546,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,induced,low gamma,0.02798762,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,induced,theta,0.18624732,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,total,alpha,0.11960377,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,total,beta,0.18173248,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,total,high gamma,0.06987575,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,total,low gamma,0.023330886,0.0,0.0,13
+troy-opto-2021-10-25d,2021-10-25,blue 5 Hz,recorded,total,theta,0.21713784,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,induced,alpha,0.26728848,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,induced,beta,-0.03293973,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,induced,high gamma,0.034090724,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,induced,low gamma,0.08417858,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,induced,theta,0.2825482,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,total,alpha,0.25855595,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,total,beta,0.031159753,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,total,high gamma,0.033558015,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,total,low gamma,0.10761988,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,laser,total,theta,0.38117945,0.0,0.0,15
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,induced,alpha,0.1652666,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,induced,beta,0.24777399,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,induced,high gamma,0.0057976916,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,induced,low gamma,-0.06553777,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,induced,theta,0.32150573,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,total,alpha,0.110889345,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,total,beta,0.21978356,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,total,high gamma,-0.0062640016,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,total,low gamma,-0.13586348,0.0,0.0,13
+troy-opto-2021-10-25e,2021-10-25,red 5 Hz,recorded,total,theta,0.22520635,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,induced,alpha,0.55877775,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,induced,beta,-0.0033840965,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,induced,high gamma,-0.083790705,0.07692307692307693,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,induced,low gamma,-0.07715783,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,induced,theta,0.6133223,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,total,alpha,0.28352216,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,total,beta,-0.08274314,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,total,high gamma,-0.1060251,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,total,low gamma,-0.08158979,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,laser,total,theta,0.10280916,0.0,0.0,13
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,induced,alpha,0.065358594,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,induced,beta,-0.0960491,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,induced,high gamma,0.015293909,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,induced,low gamma,0.02686558,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,induced,theta,0.06374623,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,total,alpha,0.037235823,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,total,beta,-0.06359325,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,total,high gamma,0.015495621,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,total,low gamma,0.04423928,0.0,0.0,15
+troy-opto-2021-11-01a,2021-11-01,blue 5 Hz,recorded,total,theta,0.010109638,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,induced,alpha,-0.08209995,0.0,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,induced,beta,-0.0711563,0.0,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,induced,high gamma,0.0121411355,0.0,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,induced,low gamma,0.00846009,0.0,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,induced,theta,-0.24309933,0.0,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,total,alpha,-0.0539115,0.07692307692307693,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,total,beta,-0.059395324,0.0,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,total,high gamma,0.07100659,0.07692307692307693,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,total,low gamma,0.16141683,0.46153846153846156,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,laser,total,theta,-0.07171839,0.23076923076923078,0.0,13
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,induced,alpha,-0.2830026,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,induced,beta,0.051902685,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,induced,high gamma,0.05701945,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,induced,low gamma,-0.043088496,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,induced,theta,-0.19263558,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,total,alpha,-0.37343025,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,total,beta,0.010378217,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,total,high gamma,0.038340304,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,total,low gamma,-0.021569634,0.0,0.0,15
+troy-opto-2021-11-01b,2021-11-01,blue 40 Hz,recorded,total,theta,-0.2600861,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,induced,alpha,-0.400086,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,induced,beta,-0.0054150955,0.0,0.07692307692307693,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,induced,high gamma,0.015111276,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,induced,low gamma,-0.087183446,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,induced,theta,-0.43666813,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,total,alpha,-0.4420826,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,total,beta,-0.022903621,0.0,0.07692307692307693,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,total,high gamma,0.012814305,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,total,low gamma,-0.083070576,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,laser,total,theta,-0.38581496,0.0,0.0,13
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,induced,alpha,0.03524428,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,induced,beta,0.040149357,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,induced,high gamma,-0.022353793,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,induced,low gamma,-0.04284405,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,induced,theta,-0.00030857173,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,total,alpha,-0.0061730114,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,total,beta,0.04302711,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,total,high gamma,-0.019494664,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,total,low gamma,-0.044265397,0.0,0.0,15
+troy-opto-2021-11-01d,2021-11-01,red 5 Hz,recorded,total,theta,-0.03834933,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,induced,alpha,-0.35757992,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,induced,beta,0.018422227,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,induced,high gamma,-0.040177025,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,induced,low gamma,-0.056914024,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,induced,theta,-0.41159528,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,total,alpha,-0.34769928,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,total,beta,0.02937626,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,total,high gamma,-0.040912025,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,total,low gamma,-0.021176826,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,laser,total,theta,-0.3240487,0.0,0.0,13
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,induced,alpha,-0.11438714,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,induced,beta,-0.12339246,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,induced,high gamma,-0.016454225,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,induced,low gamma,-0.047561694,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,induced,theta,-0.10949206,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,total,alpha,-0.13712911,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,total,beta,-0.092277914,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,total,high gamma,-0.025120553,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,total,low gamma,-0.02680177,0.0,0.0,15
+troy-opto-2021-11-04f,2021-11-04,red 5 Hz,recorded,total,theta,-0.15746075,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,induced,alpha,0.4164141,0.3076923076923077,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,induced,beta,-0.09492662,0.23076923076923078,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,induced,high gamma,-0.0014200776,0.0,0.07692307692307693,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,induced,low gamma,-0.073709466,0.0,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,induced,theta,0.5238768,0.3076923076923077,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,total,alpha,0.6254221,0.38461538461538464,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,total,beta,-0.05150353,0.23076923076923078,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,total,high gamma,0.013431628,0.0,0.07692307692307693,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,total,low gamma,0.0129526425,0.07692307692307693,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,laser,total,theta,0.9312984,0.46153846153846156,0.0,13
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,induced,alpha,0.1527095,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,induced,beta,0.04186383,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,induced,high gamma,0.013526078,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,induced,low gamma,0.009322397,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,induced,theta,0.027101744,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,total,alpha,0.10095724,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,total,beta,0.004547854,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,total,high gamma,-0.00061457633,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,total,low gamma,0.017763847,0.0,0.0,15
+troy-opto-2021-11-05b,2021-11-05,blue 5 Hz,recorded,total,theta,0.039772835,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,induced,alpha,0.025733475,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,induced,beta,-0.028853135,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,induced,high gamma,0.0040244386,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,induced,low gamma,-0.014543505,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,induced,theta,-0.04336667,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,total,alpha,0.0039339205,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,total,beta,-0.10756015,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,total,high gamma,0.009536267,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,total,low gamma,-0.014537792,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,laser,total,theta,-0.011189893,0.0,0.0,13
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,induced,alpha,-0.33026594,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,induced,beta,-0.121340424,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,induced,high gamma,-0.040472,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,induced,low gamma,0.0007014531,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,induced,theta,-0.25091845,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,total,alpha,-0.32737073,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,total,beta,-0.12868801,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,total,high gamma,-0.04252957,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,total,low gamma,-0.010822938,0.0,0.0,15
+troy-opto-2021-11-05d,2021-11-05,red 5 Hz,recorded,total,theta,-0.27645093,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,induced,alpha,-0.41141513,0.0,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,induced,beta,-0.22743824,0.0,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,induced,high gamma,-0.00861796,0.0,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,induced,low gamma,0.11919075,0.23076923076923078,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,induced,theta,0.39183155,0.15384615384615385,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,total,alpha,-0.41338918,0.0,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,total,beta,-0.20657,0.0,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,total,high gamma,-0.010937382,0.0,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,total,low gamma,0.094536126,0.23076923076923078,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,laser,total,theta,0.27352062,0.15384615384615385,0.0,13
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,induced,alpha,0.058821768,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,induced,beta,-0.12221177,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,induced,high gamma,0.025010828,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,induced,low gamma,-0.0110642845,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,induced,theta,0.014757341,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,total,alpha,0.02685426,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,total,beta,-0.106623024,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,total,high gamma,0.030686317,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,total,low gamma,-0.0065362053,0.0,0.0,15
+troy-opto-2021-11-05f,2021-11-05,blue 40 Hz,recorded,total,theta,0.007825523,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,induced,alpha,-0.26590055,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,induced,beta,-0.18073143,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,induced,high gamma,-0.032929033,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,induced,low gamma,-0.09549867,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,induced,theta,-0.47318065,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,total,alpha,-0.25295034,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,total,beta,-0.14830156,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,total,high gamma,-0.051930264,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,total,low gamma,-0.09375389,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,laser,total,theta,-0.4600283,0.0,0.0,13
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,induced,alpha,0.2874363,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,induced,beta,-0.014071345,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,induced,high gamma,-0.02048365,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,induced,low gamma,0.04138284,0.0,0.06666666666666667,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,induced,theta,0.3263214,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,total,alpha,0.3005467,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,total,beta,0.021546233,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,total,high gamma,-0.028909419,0.0,0.0,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,total,low gamma,0.03808217,0.0,0.06666666666666667,15
+troy-opto-2021-11-08b,2021-11-08,blue 5 Hz,recorded,total,theta,0.3193013,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,induced,alpha,0.06176986,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,induced,beta,-0.15607327,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,induced,high gamma,-0.040117197,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,induced,low gamma,0.12117993,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,induced,theta,-0.05117192,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,total,alpha,0.09830136,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,total,beta,-0.1824964,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,total,high gamma,-0.05042575,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,total,low gamma,0.08402727,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,laser,total,theta,-0.017122071,0.0,0.0,13
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,induced,alpha,0.08311923,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,induced,beta,0.21338701,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,induced,high gamma,-0.007902146,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,induced,low gamma,-0.010062393,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,induced,theta,0.076597914,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,total,alpha,0.06634581,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,total,beta,0.19107455,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,total,high gamma,-0.0013203851,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,total,low gamma,0.021327801,0.0,0.0,15
+troy-opto-2021-11-08d,2021-11-08,red 5 Hz,recorded,total,theta,0.0893924,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,induced,alpha,-0.3683503,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,induced,beta,-0.093156405,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,induced,high gamma,-0.03596093,0.0,0.07692307692307693,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,induced,low gamma,-0.052016456,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,induced,theta,0.020926971,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,total,alpha,-0.39653265,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,total,beta,-0.08805641,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,total,high gamma,-0.02522652,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,total,low gamma,-0.07418341,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,laser,total,theta,-0.020528384,0.0,0.0,13
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,induced,alpha,0.19524954,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,induced,beta,-0.14931871,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,induced,high gamma,0.025066936,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,induced,low gamma,-0.09523301,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,induced,theta,0.06821918,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,total,alpha,0.14765176,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,total,beta,-0.13327858,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,total,high gamma,0.013147752,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,total,low gamma,-0.14707685,0.0,0.0,15
+troy-opto-2021-11-08f,2021-11-08,blue 40 Hz,recorded,total,theta,0.014364674,0.0,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,induced,alpha,-0.20572445,0.0,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,induced,beta,0.0056767054,0.0,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,induced,high gamma,0.005586739,0.0,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,induced,low gamma,0.061186433,0.0,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,induced,theta,-0.053215697,0.0,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,total,alpha,3.296566,0.7333333333333333,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,total,beta,0.9261284,0.6,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,total,high gamma,0.0017562667,0.0,0.06666666666666667,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,total,low gamma,0.17936254,0.13333333333333333,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,laser,total,theta,4.515361,0.8,0.0,15
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,induced,alpha,-0.1492129,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,induced,beta,0.031130968,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,induced,high gamma,0.041983813,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,induced,low gamma,0.14855641,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,induced,theta,-0.20752026,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,total,alpha,-0.12988141,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,total,beta,0.035349037,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,total,high gamma,0.036851343,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,total,low gamma,0.14479145,0.0,0.0,13
+troy-opto-2021-11-17a,2021-11-17,blue 5 Hz,recorded,total,theta,-0.14394473,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,induced,alpha,-0.05684767,0.0,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,induced,beta,0.1202051,0.0,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,induced,high gamma,0.020345237,0.0,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,induced,low gamma,0.0693525,0.0,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,induced,theta,0.025172457,0.0,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,total,alpha,4.112363,0.6666666666666666,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,total,beta,1.2942836,0.6,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,total,high gamma,0.0039649555,0.26666666666666666,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,total,low gamma,0.3646696,0.4,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,laser,total,theta,4.7769146,0.7333333333333333,0.0,15
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,induced,alpha,-0.16723785,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,induced,beta,0.12285416,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,induced,high gamma,-0.015485121,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,induced,low gamma,-0.0029649553,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,induced,theta,-0.037965186,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,total,alpha,-0.16004208,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,total,beta,0.06731956,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,total,high gamma,-0.004620773,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,total,low gamma,0.004559749,0.0,0.0,13
+troy-opto-2021-11-17d,2021-11-17,blue 5 Hz,recorded,total,theta,-0.0020446964,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,induced,alpha,-0.12647861,0.0,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,induced,beta,0.09126751,0.0,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,induced,high gamma,0.0032738585,0.0,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,induced,low gamma,0.016917657,0.0,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,induced,theta,-0.08496946,0.0,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,total,alpha,2.650418,0.8666666666666667,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,total,beta,0.7948485,0.5333333333333333,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,total,high gamma,0.0033866346,0.06666666666666667,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,total,low gamma,0.09853873,0.06666666666666667,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,laser,total,theta,3.6225035,0.8666666666666667,0.0,15
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,induced,alpha,0.041163355,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,induced,beta,0.021945976,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,induced,high gamma,0.09163909,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,induced,low gamma,0.045579184,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,induced,theta,-0.0383569,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,total,alpha,0.052950256,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,total,beta,-0.009861575,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,total,high gamma,0.09445659,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,total,low gamma,0.05371224,0.0,0.0,13
+troy-opto-2021-11-22a,2021-11-22,blue 5 Hz,recorded,total,theta,-0.0038675321,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,induced,alpha,-0.30652428,0.0,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,induced,beta,0.08601026,0.0,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,induced,high gamma,-0.023729924,0.0,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,induced,low gamma,0.19311921,0.0,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,induced,theta,-0.26781476,0.0,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,total,alpha,3.5866876,0.9333333333333333,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,total,beta,0.84351933,0.5333333333333333,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,total,high gamma,0.0073066363,0.0,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,total,low gamma,0.20357618,0.13333333333333333,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,laser,total,theta,5.3456774,0.9333333333333333,0.0,15
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,induced,alpha,0.36479527,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,induced,beta,0.12820324,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,induced,high gamma,-0.039389115,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,induced,low gamma,0.01629825,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,induced,theta,0.42698726,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,total,alpha,0.46935922,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,total,beta,0.14101072,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,total,high gamma,-0.034011614,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,total,low gamma,0.015561653,0.0,0.0,13
+troy-opto-2021-11-22e,2021-11-22,blue 5 Hz,recorded,total,theta,0.47822568,0.0,0.0,13
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,induced,alpha,-0.06655202,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,induced,beta,0.12224716,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,induced,high gamma,-0.01782043,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,induced,low gamma,0.1629749,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,induced,theta,-0.16637143,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,total,alpha,2.6048265,0.6,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,total,beta,0.4342919,0.3333333333333333,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,total,high gamma,0.015508002,0.06666666666666667,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,total,low gamma,0.21809162,0.13333333333333333,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,laser,total,theta,3.9902618,0.6,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,induced,alpha,0.6346953,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,induced,beta,0.21210334,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,induced,high gamma,-0.005376218,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,induced,low gamma,0.02982413,0.06666666666666667,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,induced,theta,0.6231403,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,total,alpha,0.72160673,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,total,beta,0.19643581,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,total,high gamma,0.0013210189,0.0,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,total,low gamma,0.04631583,0.06666666666666667,0.0,15
+troy-opto-2022-02-04a,2022-02-04,blue 5 Hz,recorded,total,theta,0.6331835,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,induced,alpha,-0.3163973,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,induced,beta,-0.17844713,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,induced,high gamma,0.024297332,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,induced,low gamma,0.025878605,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,induced,theta,-0.43505776,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,total,alpha,-0.30776617,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,total,beta,-0.11031537,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,total,high gamma,0.07129944,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,total,low gamma,0.19422486,0.4,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,laser,total,theta,-0.023872301,0.2,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,induced,alpha,-0.22256893,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,induced,beta,-0.15897678,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,induced,high gamma,-0.115976475,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,induced,low gamma,0.09696699,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,induced,theta,-0.33825243,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,total,alpha,-0.20249201,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,total,beta,-0.15592006,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,total,high gamma,-0.100145936,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,total,low gamma,0.10351292,0.0,0.0,15
+troy-opto-2022-02-04b,2022-02-04,blue 40 Hz,recorded,total,theta,-0.30959857,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,induced,alpha,0.57263744,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,induced,beta,0.1292788,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,induced,high gamma,-0.0013079562,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,induced,low gamma,0.17357774,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,induced,theta,0.6664341,0.06666666666666667,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,total,alpha,1.3875015,0.5333333333333333,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,total,beta,0.5021059,0.4,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,total,high gamma,0.06479145,0.26666666666666666,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,total,low gamma,0.3169268,0.26666666666666666,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,laser,total,theta,1.644537,0.5333333333333333,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,induced,alpha,-0.06392372,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,induced,beta,0.017123934,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,induced,high gamma,0.049079955,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,induced,low gamma,0.03851067,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,induced,theta,0.05595958,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,total,alpha,-0.06835979,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,total,beta,0.07809313,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,total,high gamma,0.06538613,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,total,low gamma,0.039245952,0.0,0.0,15
+troy-opto-2022-02-09a,2022-02-09,blue 5 Hz,recorded,total,theta,0.07409199,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,induced,alpha,0.12902904,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,induced,beta,0.05026843,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,induced,high gamma,0.04315885,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,induced,low gamma,0.19037889,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,induced,theta,-0.08684513,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,total,alpha,0.26873896,0.2,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,total,beta,0.17098829,0.06666666666666667,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,total,high gamma,0.24504445,0.3333333333333333,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,total,low gamma,0.43987924,0.4666666666666667,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,laser,total,theta,0.25920126,0.26666666666666666,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,induced,alpha,-0.078832164,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,induced,beta,0.0619337,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,induced,high gamma,0.09878217,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,induced,low gamma,0.0139043685,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,induced,theta,-0.12450396,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,total,alpha,-0.062297396,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,total,beta,0.07326841,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,total,high gamma,0.10291079,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,total,low gamma,0.031070314,0.0,0.0,15
+troy-opto-2022-02-09b,2022-02-09,blue 40 Hz,recorded,total,theta,-0.12592351,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,induced,alpha,-0.2402441,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,induced,beta,-0.13891067,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,induced,high gamma,0.04939732,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,induced,low gamma,0.06427065,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,induced,theta,-0.7142839,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,total,alpha,-0.26345304,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,total,beta,-0.18370253,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,total,high gamma,0.044766583,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,total,low gamma,0.15429218,0.06666666666666667,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,laser,total,theta,-0.6732899,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,induced,alpha,-0.123412445,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,induced,beta,-0.092698894,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,induced,high gamma,0.04062843,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,induced,low gamma,0.07035409,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,induced,theta,-0.24696575,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,total,alpha,-0.117786594,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,total,beta,-0.08877895,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,total,high gamma,0.035320792,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,total,low gamma,0.039538387,0.0,0.0,15
+troy-opto-2022-02-09c,2022-02-09,blue 40 Hz,recorded,total,theta,-0.32675612,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,induced,alpha,0.39581093,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,induced,beta,-0.08343999,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,induced,high gamma,0.05530789,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,induced,low gamma,0.030186092,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,induced,theta,0.577524,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,total,alpha,0.53303385,0.2,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,total,beta,0.028827026,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,total,high gamma,0.060279727,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,total,low gamma,0.028151192,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,laser,total,theta,0.75640506,0.26666666666666666,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,induced,alpha,-0.015936911,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,induced,beta,-0.08825611,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,induced,high gamma,0.060697876,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,induced,low gamma,0.023205753,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,induced,theta,-0.16367316,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,total,alpha,-0.01465597,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,total,beta,-0.10477989,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,total,high gamma,0.049557537,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,total,low gamma,0.015774185,0.0,0.0,15
+troy-opto-2022-02-09d,2022-02-09,blue 5 Hz,recorded,total,theta,-0.1391881,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,induced,alpha,0.54846174,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,induced,beta,0.4590701,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,induced,high gamma,0.088922225,0.13333333333333333,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,induced,low gamma,0.23189619,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,induced,theta,0.3255707,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,total,alpha,0.5237281,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,total,beta,0.44912487,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,total,high gamma,0.07439685,0.13333333333333333,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,total,low gamma,0.22777301,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,laser,total,theta,0.32287425,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,induced,alpha,0.06436962,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,induced,beta,0.07805805,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,induced,high gamma,0.05739653,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,induced,low gamma,0.1649217,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,induced,theta,-0.043076206,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,total,alpha,0.08120857,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,total,beta,0.11299986,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,total,high gamma,0.04595623,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,total,low gamma,0.17283499,0.0,0.0,15
+troy-opto-2022-02-16c,2022-02-16,red 40 Hz,recorded,total,theta,-0.039220635,0.0,0.0,15

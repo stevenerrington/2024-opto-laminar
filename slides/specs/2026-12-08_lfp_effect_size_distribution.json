@@ -1,0 +1,41 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-04",
+  "title": "AC effect sizes are broad (0–20 dB); frontal effects are small and rare",
+  "figure": "lfp_effect_size_distribution.png",
+  "figure_caption": "A, E: power change at the stimulation frequency per penetration (median over channels); red ticks = red-light sessions (null). B–D, F–H: blue 5 Hz examples at the 90th (strong) and 25th (weak) percentile: mean LFP, time–frequency power and spectrum at the best channel.",
+  "results": [
+    "AC, blue: median +3.0 dB at 5 Hz (10–90th pct 0.2–10) and +6.4 dB at 40 Hz (0.2–17); red ≈ 0 dB",
+    "81% (5 Hz) and 78% (40 Hz) of blue AC penetrations exceed the largest red effect; median paired d_z 0.9 and 1.9",
+    "Frontal, blue: median +0.2 dB at 5 Hz (−0.7 to +1.0), 0.0 dB at 40 Hz; d_z ≈ 0.05",
+    "Strong AC example: +10 dB, 14/15 channels (square, artefact-like plateaus); weak: +0.6 dB, 5/15. Strong frontal example: +1.0 dB on 1/15 channels, a late low-frequency rise rather than pulse-locked",
+    "The red null is only 11 sessions"
+  ],
+  "method": "Power at the stimulation frequency, stim 200–700 ms vs baseline −600 to −100 ms (multitaper, bipolar). Penetration = median over channels; d_z = paired Cohen's d across trains (log power).",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 09:02 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/lfp_{bandpower_extract, power_blue_vs_red, effect_size_distribution}.py"
+    ],
+    [
+      "Data",
+      "Mnemosyne:/Data/2025_macaque_opto (.mat LFP + laser events) · results/opto_log_curated.csv"
+    ],
+    [
+      "Outputs",
+      "results/lfp_effect_size_penetration.csv · results/figures/lfp_effect_size_distribution.png"
+    ]
+  ]
+}

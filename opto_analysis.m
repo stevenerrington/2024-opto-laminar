@@ -6,7 +6,9 @@
 clear all; clc; warning off
 
 % Setup data directories for use throughout scripts
-dirs = set_directories();
+dirs.mat_data = 
+
+/Users/stevenerrington/Desktop/Data
 
 % Import and curate experimental log
 optoLog = webread(sprintf('https://docs.google.com/spreadsheets/d/%s/gviz/tq?tqx=out:csv&sheet=%s',...

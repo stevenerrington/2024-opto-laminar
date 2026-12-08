@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-07",
+  "title": "Frontal MUA responds to AC stimulation with a ~60 ms onset burst",
+  "figure": "frontal_mua_examples.png",
+  "figure_caption": "A–D: example sessions, frontal MUA at every site (top) and the best site (bottom; grey = AC laser-probe site, scaled). E: same-day blue vs red (2021-10-25a/e). F–G: population, best frontal site per session.",
+  "results": [
+    "Responses sit on a block of 4–7 neighbouring frontal sites (premotor or 44) that shifts between days",
+    "Onset ~50–70 ms; at 5 Hz bursts can follow each pulse; at 40 Hz an onset (and offset) response only",
+    "Strongest frontal response (2022-02-04) occurred with no AC MUA drive at the contacts",
+    "Same-day red light: no frontal response; red and non-responders show only a small selection-bias bump"
+  ],
+  "method": "MUA: 500–5000 Hz, probe-median reference, −4×MAD crossings from raw 32 kHz .dat; z vs −500–0 ms baseline. Frontal responder = ≥ 1 site with a significant 50–200 ms increase (BH-FDR).",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:04 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/frontal_mua_examples.py"
+    ],
+    [
+      "Data",
+      "Dagda:/…/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events)"
+    ],
+    [
+      "Outputs",
+      "results/figures/frontal_mua_examples.png"
+    ]
+  ]
+}

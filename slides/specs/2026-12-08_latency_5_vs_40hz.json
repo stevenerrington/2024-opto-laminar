@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-15",
+  "title": "AC and frontal latencies are identical at 5 and 40 Hz",
+  "figure": "latency_5_vs_40hz.png",
+  "figure_caption": "A–B: onset latency distributions for AC and frontal MUA. C: medians for onset, half-peak and peak. D: frontal onset in day × fibre pairs responsive at both frequencies.",
+  "results": [
+    "AC onset 3.5 ms at both frequencies (p = 0.76); half-peak and peak also unchanged",
+    "Frontal onset 67.5 ms at both (p = 1.0); half-peak 60.5 vs 59 ms; AC → frontal lag 68 vs 73 ms (p = 1.0)",
+    "40 Hz delivers 2–3 pulses in the first 60 ms yet frontal starts at the same time: against build-up",
+    "Paired comparison limited (8 frontal pairs)"
+  ],
+  "method": "Latencies from latency_ac_vs_frontal.py (first pulse, 1 ms bins). Mann–Whitney on all responsive sessions; Wilcoxon on day × fibre pairs.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:41 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/latency_ac_vs_frontal.py · analysis/latency_5_vs_40hz.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events)"
+    ],
+    [
+      "Outputs",
+      "results/latency_5_vs_40hz_tests.csv · results/figures/latency_5_vs_40hz.png"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-01",
+  "title": "AC stimulation changes local LFP power but not frontal LFP power",
+  "figure": "lfp_power_ac_stim.png",
+  "figure_caption": "Left: example day (2021-09-03, superficial fibre): raw bipolar LFP and time–frequency power, AC channel at the light site and most modulated frontal channel. Right: penetration medians by band (stars: day-level Wilcoxon vs 0, Holm).",
+  "results": [
+    "94 penetration pairs (blue 5 Hz 42, blue 40 Hz 41, red 11), 27 days, 2,646 bipolar channels",
+    "AC total power is dominated by the pulse-locked light artefact/evoked response (square plateaus in raw LFP)",
+    "AC induced power (ERP removed): 40 Hz suppresses θ–α by ~0.45 dB (Holm p ≤ 0.002); 5 Hz: no change",
+    "Frontal: no reliable change in any band (Holm p > 0.06; ~1% of channels significant); trend θ ↓ 0.2 dB at 40 Hz",
+    "Red light: no significant change (n = 11, underpowered)"
+  ],
+  "method": "Bipolar LFP; multitaper power, stim 200–700 ms vs baseline −600 to −100 ms; stimulation harmonics excluded; induced = trains minus mean ERP. Channels: Wilcoxon across trains, BH-FDR per penetration.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 08:05 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/lfp_bandpower_extract.py · analysis/lfp_power_ac_stim.py · analysis/ac_stim_timefreq.ipynb"
+    ],
+    [
+      "Data",
+      "Mnemosyne:/Data/2025_macaque_opto (.mat LFP + laser events) · results/opto_log_curated.csv"
+    ],
+    [
+      "Outputs",
+      "results/lfp_power_{channel_stats,penetration,day_tests}.csv · results/figures/lfp_power_ac_stim.png"
+    ]
+  ]
+}

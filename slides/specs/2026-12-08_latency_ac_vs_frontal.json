@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-11",
+  "title": "Frontal MUA lags AC by ~60–70 ms: not monosynaptic",
+  "figure": "latency_ac_vs_frontal.png",
+  "figure_caption": "A: population responses (best site per session, normalised). B: onset latency distributions. C: AC vs frontal latency in the same session. D: latency to each pulse at 5 Hz.",
+  "results": [
+    "AC onset ~4 ms (half-peak 4 ms, peak ~8 ms): direct ChR2-driven spiking",
+    "Frontal onset 68 ms (IQR 62–76), half-peak 60 ms, peak ~75 ms",
+    "Same session (n = 20): frontal − AC = 69 ms (IQR 60–79), p = 9×10⁻⁵; every pair frontal later",
+    "A direct projection over ~8–10 mm predicts ~10–25 ms, so the route is multi-step or slowly recruited"
+  ],
+  "method": "MUA, first pulse, 1 ms bins, 3 ms smoothing. Onset = 3 consecutive ms > baseline + 3 SD (search from 3 ms); also half-peak and peak.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:09 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/latency_ac_vs_frontal.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events)"
+    ],
+    [
+      "Outputs",
+      "results/latency_ac_vs_frontal.csv · results/figures/latency_ac_vs_frontal.png"
+    ]
+  ]
+}

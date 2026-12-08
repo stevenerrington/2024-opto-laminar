@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-12",
+  "title": "No early frontal component; latency is fixed, favouring a multi-step route",
+  "figure": "route_vs_buildup.png",
+  "figure_caption": "A–B: frontal MUA and LFP at 5–30 vs 50–200 ms (all sessions, no site selection). C: latency vs AC drive. D: 5 vs 40 Hz latency. E: trains split by AC spike count.",
+  "results": [
+    "Early window: MUA +0.01 z (95% CI −0.06 to +0.08), LFP not different from red; late: +1.7 z and +5.7 z",
+    "Latency does not shorten with AC drive (r = −0.22, p = 0.20) or at 40 Hz (60 vs 59 ms)",
+    "High-AC trains: frontal response slightly larger (p = 0.014) but not earlier (+5 ms, p = 0.21)",
+    "Contact-level AC spikes are a poor proxy for the driving population, so build-up is weakened, not excluded"
+  ],
+  "method": "MUA mean z over all 16 frontal sites; LFP evoked RMS z. Latency = half-peak at the best frontal site. Trial split at the median AC spike count (3–50 ms, all laser-probe sites).",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:16 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/route_vs_buildup.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (events)"
+    ],
+    [
+      "Outputs",
+      "results/route_vs_buildup_{sessions,trial_split}.csv · results/figures/route_vs_buildup.png"
+    ]
+  ]
+}

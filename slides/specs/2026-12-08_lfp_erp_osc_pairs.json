@@ -1,0 +1,40 @@
+{
+  "project": "2024-opto-laminar · Troy · AC optogenetics",
+  "result_id": "R-2026-12-08-10",
+  "title": "Pair sessions show a larger frontal ERP but no reliable oscillatory change",
+  "figure": "lfp_erp_osc_pairs.png",
+  "figure_caption": "A–B: frontal ERP strength and largest-channel ERPs; C: frontal induced power in pair sessions; D: band power; E–F: AC–frontal coherence change (induced LFP). Groups: pair sessions (19), blue without a pair (58), red (9).",
+  "results": [
+    "Frontal ERP: peak z 6.4 at ~155–200 ms in pair sessions vs 4.5 in non-pair sessions (p = 0.02)",
+    "Induced power: mean shows θ–α dip at 150–450 ms and a later rise, but no band differs from 0 at 200–700 ms",
+    "AC–frontal coherence: small θ decrease in pair sessions (−0.014, p = 0.01, uncorrected); no α–γ change",
+    "No sign of sustained entrainment or increased coupling during the train"
+  ],
+  "method": "Bipolar LFP; induced = trains minus mean ERP (removes artefact and evoked response). Morlet power (dB vs baseline); multitaper coherence, stim 200–700 vs −600 to −100 ms.",
+  "meta": [
+    [
+      "Analysis",
+      "2026-12-08 12:31 UTC"
+    ],
+    [
+      "By",
+      "SPE (& Claude)"
+    ],
+    [
+      "Code",
+      "git 97b4e9c (analysis/ not yet committed)"
+    ],
+    [
+      "Scripts",
+      "analysis/lfp_erp_osc_pairs.py"
+    ],
+    [
+      "Data",
+      "Dagda:/KIKUCHI-LOCAL/data/ephys/bin (.dat) · Mnemosyne:/Data/2025_macaque_opto (LFP + events)"
+    ],
+    [
+      "Outputs",
+      "results/lfp_erp_osc_pairs_sessions.csv · results/figures/lfp_erp_osc_pairs.png"
+    ]
+  ]
+}
